@@ -1,0 +1,174 @@
+{
+ "val": {
+  "subset": "val",
+  "tiles": [
+   "3",
+   "32"
+  ],
+  "pixels": {
+   "scored": 9969250,
+   "wrong": 927922,
+   "error_rate": 0.09307841612959851,
+   "mean_max_prob_wrong": 0.8093082920762737,
+   "mean_max_prob_right": 0.9715530467426907,
+   "share_of_wrong_px_with_max_prob_ge_0.9": 0.4209524076377109,
+   "share_of_right_px_with_max_prob_ge_0.9": 0.9183250513641359,
+   "pixel_auroc_uncertainty_detects_errors": 0.899774446273697
+  },
+  "top_confusions_truth_to_predicted": [
+   {
+    "truth": "buildings",
+    "predicted": "roads",
+    "share_of_wrong_px": 0.22555775162136474
+   },
+   {
+    "truth": "low veg.",
+    "predicted": "trees",
+    "share_of_wrong_px": 0.15814152482644014
+   },
+   {
+    "truth": "roads",
+    "predicted": "low veg.",
+    "share_of_wrong_px": 0.13164468565245785
+   },
+   {
+    "truth": "roads",
+    "predicted": "buildings",
+    "share_of_wrong_px": 0.1303816484575212
+   },
+   {
+    "truth": "trees",
+    "predicted": "low veg.",
+    "share_of_wrong_px": 0.12077415989706031
+   }
+  ],
+  "regions": {
+   "count": 176,
+   "true_error_rate": {
+    "mean": 0.09328404045498973,
+    "median": 0.06716501934300921,
+    "max": 0.7806555269922879
+   },
+   "score_max": {
+    "confidence": 0.1558171063661575,
+    "cnn_per_seed": [
+     0.2998904883861542,
+     0.3068803548812866,
+     0.2806528508663177
+    ]
+   },
+   "score_mean": {
+    "confidence": 0.04379839432526333,
+    "cnn_per_seed": [
+     0.09597833124412727,
+     0.1023243812801824,
+     0.10465786341493098
+    ]
+   },
+   "high_error_regions_ge_0.3": {
+    "count": 6,
+    "share_of_wrong_px": 0.1866848722198633,
+    "picked_by_confidence": 4,
+    "picked_by_cnn_seed0": 0,
+    "picked_by_true_error_rate": 6
+   },
+   "picked_by_both_rankings": 4,
+   "picked_by_confidence": 16,
+   "picked_by_cnn_seed0": 17
+  },
+  "confidently_wrong": {
+   "threshold": 0.9,
+   "share_among_wrong_px_in_regions_picked_by_confidence": 0.4568057362175009,
+   "share_among_wrong_px_in_regions_not_picked": 0.40779685285738276,
+   "regions_oracle_picks_but_confidence_misses": 7,
+   "share_confidently_wrong_in_those_regions": 0.6085521126760564
+  }
+ },
+ "test": {
+  "subset": "test",
+  "tiles": [
+   "5",
+   "15",
+   "21",
+   "30"
+  ],
+  "pixels": {
+   "scored": 17677675,
+   "wrong": 1736693,
+   "error_rate": 0.09824216137020281,
+   "mean_max_prob_wrong": 0.8207548976704577,
+   "mean_max_prob_right": 0.971147594232275,
+   "share_of_wrong_px_with_max_prob_ge_0.9": 0.46265229375600636,
+   "share_of_right_px_with_max_prob_ge_0.9": 0.9153228452299864,
+   "pixel_auroc_uncertainty_detects_errors": 0.8812697784678705
+  },
+  "top_confusions_truth_to_predicted": [
+   {
+    "truth": "low veg.",
+    "predicted": "trees",
+    "share_of_wrong_px": 0.24678051906698537
+   },
+   {
+    "truth": "buildings",
+    "predicted": "roads",
+    "share_of_wrong_px": 0.1954997227489257
+   },
+   {
+    "truth": "trees",
+    "predicted": "low veg.",
+    "share_of_wrong_px": 0.16184092410115086
+   },
+   {
+    "truth": "roads",
+    "predicted": "low veg.",
+    "share_of_wrong_px": 0.11425220231785353
+   },
+   {
+    "truth": "roads",
+    "predicted": "buildings",
+    "share_of_wrong_px": 0.06955691074933797
+   }
+  ],
+  "regions": {
+   "count": 336,
+   "true_error_rate": {
+    "mean": 0.09882674699326414,
+    "median": 0.08083706795668852,
+    "max": 0.8312988324504367
+   },
+   "score_max": {
+    "confidence": 0.1707523167133331,
+    "cnn_per_seed": [
+     0.2637083232402801,
+     0.3278715908527374,
+     0.2735406458377838
+    ]
+   },
+   "score_mean": {
+    "confidence": 0.04403237682085347,
+    "cnn_per_seed": [
+     0.10445866984359561,
+     0.11746687699286706,
+     0.11947656548138526
+    ]
+   },
+   "high_error_regions_ge_0.3": {
+    "count": 7,
+    "share_of_wrong_px": 0.12243269247932709,
+    "picked_by_confidence": 4,
+    "picked_by_cnn_seed0": 0,
+    "picked_by_true_error_rate": 7
+   },
+   "picked_by_both_rankings": 5,
+   "picked_by_confidence": 33,
+   "picked_by_cnn_seed0": 32
+  },
+  "confidently_wrong": {
+   "threshold": 0.9,
+   "share_among_wrong_px_in_regions_picked_by_confidence": 0.4711722484948822,
+   "share_among_wrong_px_in_regions_not_picked": 0.4602078970651657,
+   "regions_oracle_picks_but_confidence_misses": 17,
+   "share_confidently_wrong_in_those_regions": 0.6408997072609439
+  }
+ }
+}

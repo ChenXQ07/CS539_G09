@@ -1,0 +1,12 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+epoch  1/10  train MSE 0.00653  eval MAE 0.0680  Spearman 0.428
+epoch  2/10  train MSE 0.00373  eval MAE 0.0572  Spearman 0.469
+epoch  3/10  train MSE 0.00286  eval MAE 0.0557  Spearman 0.455
+epoch  4/10  train MSE 0.00213  eval MAE 0.0529  Spearman 0.471
+epoch  5/10  train MSE 0.00184  eval MAE 0.0538  Spearman 0.475
+epoch  6/10  train MSE 0.00168  eval MAE 0.0523  Spearman 0.473
+epoch  7/10  train MSE 0.00157  eval MAE 0.0537  Spearman 0.478
+epoch  8/10  train MSE 0.00153  eval MAE 0.0527  Spearman 0.471
+epoch  9/10  train MSE 0.00146  eval MAE 0.0527  Spearman 0.472
+epoch 10/10  train MSE 0.00142  eval MAE 0.0544  Spearman 0.474
+eval tiles ['3', '32']: CNN MAE 0.0544 (Spearman 0.474) | confidence baseline MAE 0.0519 (Spearman 0.760) | constant MAE 0.0702

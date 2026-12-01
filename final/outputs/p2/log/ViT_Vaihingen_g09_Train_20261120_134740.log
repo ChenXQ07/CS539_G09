@@ -1,0 +1,2048 @@
+ViT, Train, Vaihingen
+Args: {"model": "ViT", "mode": "Train", "epochs": 50, "milestones": [25, 35, 45], "lr": 0.01, "val_interval": 1000, "val_stride": 32, "iters_per_epoch": null, "amp": false, "weights": null, "seed": 0, "tag": "g09"}
+Log file: outputs\p2\log\ViT_Vaihingen_g09_Train_20261120_134740.log
+Device: NVIDIA GeForce RTX 5080
+Params: 93766086 (93.77 M)
+training :  8, testing :  2, Stride_Size :  32 , BATCH_SIZE :  10
+[13:47:47] Train (epoch 1/50) [0/1000 (0%)]	Lr: 0.010000	Loss: 1.787462	Accuracy: 15.54	Elapsed: 0.1 min
+[13:48:12] Train (epoch 1/50) [100/1000 (10%)]	Lr: 0.010000	Loss: 0.634965	Accuracy: 73.28	Elapsed: 0.5 min
+[13:48:37] Train (epoch 1/50) [200/1000 (20%)]	Lr: 0.010000	Loss: 0.570663	Accuracy: 80.16	Elapsed: 0.9 min
+[13:49:02] Train (epoch 1/50) [300/1000 (30%)]	Lr: 0.010000	Loss: 0.439371	Accuracy: 83.01	Elapsed: 1.4 min
+[13:49:27] Train (epoch 1/50) [400/1000 (40%)]	Lr: 0.010000	Loss: 0.393618	Accuracy: 86.59	Elapsed: 1.8 min
+[13:49:52] Train (epoch 1/50) [500/1000 (50%)]	Lr: 0.010000	Loss: 0.356480	Accuracy: 83.66	Elapsed: 2.2 min
+[13:50:17] Train (epoch 1/50) [600/1000 (60%)]	Lr: 0.010000	Loss: 0.383562	Accuracy: 84.89	Elapsed: 2.6 min
+[13:50:43] Train (epoch 1/50) [700/1000 (70%)]	Lr: 0.010000	Loss: 0.390872	Accuracy: 87.22	Elapsed: 3.0 min
+[13:51:07] Train (epoch 1/50) [800/1000 (80%)]	Lr: 0.010000	Loss: 0.345296	Accuracy: 88.77	Elapsed: 3.4 min
+[13:51:33] Train (epoch 1/50) [900/1000 (90%)]	Lr: 0.010000	Loss: 0.282963	Accuracy: 80.69	Elapsed: 3.9 min
+Confusion matrix :
+[[4005849  115152  137823   23229   20648       0]
+ [ 197480 2453250   25161    5990    3842   51014]
+ [  39550   18337 1118481  102957     227       0]
+ [  20192    4211  179785 1254971      15       0]
+ [  35262    3076    1105      44  106260       0]
+ [  28080   12230     374      11    4644       0]]
+9969250 pixels processed
+Total accuracy : 89.66
+roads: 0.9310
+buildings: 0.8964
+low veg.: 0.8741
+trees: 0.8601
+cars: 0.7291
+clutter: 0.0000
+---
+F1Score :
+roads: 0.9284
+buildings: 0.9183
+low veg.: 0.8157
+trees: 0.8818
+cars: 0.7553
+clutter: 0.0000
+mean F1Score: 0.8599
+---
+Kappa: 0.8527
+[0.86645455 0.84895093 0.68880466 0.7885931  0.60677352 0.        ]
+mean MIoU: 0.7599
+---
+Validation @ epoch 1 iter 1000: mIoU 0.7599 (91.5 s)  -> new best, saved to outputs\p2\weights\ViT_Vaihingen_g09_best.pth  (best 0.7599)
+[13:53:29] Train (epoch 2/50) [0/1000 (0%)]	Lr: 0.010000	Loss: 0.265224	Accuracy: 89.27	Elapsed: 5.8 min
+[13:53:55] Train (epoch 2/50) [100/1000 (10%)]	Lr: 0.010000	Loss: 0.318664	Accuracy: 87.15	Elapsed: 6.2 min
+[13:54:17] Train (epoch 2/50) [200/1000 (20%)]	Lr: 0.010000	Loss: 0.267428	Accuracy: 87.89	Elapsed: 6.6 min
+[13:54:38] Train (epoch 2/50) [300/1000 (30%)]	Lr: 0.010000	Loss: 0.274338	Accuracy: 87.83	Elapsed: 6.9 min
+[13:55:00] Train (epoch 2/50) [400/1000 (40%)]	Lr: 0.010000	Loss: 0.271309	Accuracy: 87.74	Elapsed: 7.3 min
+[13:55:25] Train (epoch 2/50) [500/1000 (50%)]	Lr: 0.010000	Loss: 0.267849	Accuracy: 91.91	Elapsed: 7.7 min
+[13:55:52] Train (epoch 2/50) [600/1000 (60%)]	Lr: 0.010000	Loss: 0.251917	Accuracy: 90.54	Elapsed: 8.2 min
+[13:56:19] Train (epoch 2/50) [700/1000 (70%)]	Lr: 0.010000	Loss: 0.266207	Accuracy: 87.56	Elapsed: 8.6 min
+[13:56:46] Train (epoch 2/50) [800/1000 (80%)]	Lr: 0.010000	Loss: 0.207900	Accuracy: 94.69	Elapsed: 9.1 min
+[13:57:12] Train (epoch 2/50) [900/1000 (90%)]	Lr: 0.010000	Loss: 0.324948	Accuracy: 84.07	Elapsed: 9.5 min
+Confusion matrix :
+[[3975157  160990   99699   36830   30025       0]
+ [ 333160 2377664   15659    8091    2163       0]
+ [  44194   32882 1013386  188758     332       0]
+ [  16442    3475   85770 1353394      93       0]
+ [  22336    5373     291      59  117688       0]
+ [   9715   34806       0      17     801       0]]
+9969250 pixels processed
+Total accuracy : 88.65
+roads: 0.9239
+buildings: 0.8688
+low veg.: 0.7920
+trees: 0.9275
+cars: 0.8075
+clutter: 0.0000
+---
+F1Score :
+roads: 0.9134
+buildings: 0.8885
+low veg.: 0.8125
+trees: 0.8885
+cars: 0.7929
+clutter: 0.0000
+mean F1Score: 0.8592
+---
+Kappa: 0.8374
+[0.84067181 0.79941283 0.68427133 0.79943931 0.65688403 0.        ]
+mean MIoU: 0.7561
+---
+Validation @ epoch 2 iter 2000: mIoU 0.7561 (94.9 s)  (best 0.7599)
+[13:59:14] Train (epoch 3/50) [0/1000 (0%)]	Lr: 0.010000	Loss: 0.221563	Accuracy: 87.79	Elapsed: 11.5 min
+[13:59:41] Train (epoch 3/50) [100/1000 (10%)]	Lr: 0.010000	Loss: 0.290517	Accuracy: 87.37	Elapsed: 12.0 min
+[14:00:08] Train (epoch 3/50) [200/1000 (20%)]	Lr: 0.010000	Loss: 0.234394	Accuracy: 87.99	Elapsed: 12.4 min
+[14:00:34] Train (epoch 3/50) [300/1000 (30%)]	Lr: 0.010000	Loss: 0.236304	Accuracy: 86.89	Elapsed: 12.9 min
+[14:01:01] Train (epoch 3/50) [400/1000 (40%)]	Lr: 0.010000	Loss: 0.290086	Accuracy: 82.55	Elapsed: 13.3 min
+[14:01:28] Train (epoch 3/50) [500/1000 (50%)]	Lr: 0.010000	Loss: 0.216902	Accuracy: 92.15	Elapsed: 13.8 min
+[14:01:55] Train (epoch 3/50) [600/1000 (60%)]	Lr: 0.010000	Loss: 0.207199	Accuracy: 93.39	Elapsed: 14.2 min
+[14:02:21] Train (epoch 3/50) [700/1000 (70%)]	Lr: 0.010000	Loss: 0.191478	Accuracy: 93.99	Elapsed: 14.7 min
+[14:02:48] Train (epoch 3/50) [800/1000 (80%)]	Lr: 0.010000	Loss: 0.203872	Accuracy: 91.54	Elapsed: 15.1 min
+[14:03:15] Train (epoch 3/50) [900/1000 (90%)]	Lr: 0.010000	Loss: 0.184082	Accuracy: 91.83	Elapsed: 15.6 min
+Confusion matrix :
+[[4056847   99624  110939   23282   12009       0]
+ [ 536042 2173371   18811    5678    2835       0]
+ [  47845   24254 1106010  101341     102       0]
+ [  17841    2294  163539 1275497       3       0]
+ [  38066    3224     254      82  104121       0]
+ [  26543   18702      90       4       0       0]]
+9969250 pixels processed
+Total accuracy : 87.43
+roads: 0.9429
+buildings: 0.7941
+low veg.: 0.8644
+trees: 0.8741
+cars: 0.7144
+clutter: 0.0000
+---
+F1Score :
+roads: 0.8989
+buildings: 0.8593
+low veg.: 0.8256
+trees: 0.8904
+cars: 0.7864
+clutter: 0.0000
+mean F1Score: 0.8521
+---
+Kappa: 0.8185
+[0.81642503 0.75337792 0.70303874 0.80242092 0.64793772 0.        ]
+mean MIoU: 0.7446
+---
+Validation @ epoch 3 iter 3000: mIoU 0.7446 (142.5 s)  (best 0.7599)
+[14:06:01] Train (epoch 4/50) [0/1000 (0%)]	Lr: 0.010000	Loss: 0.151493	Accuracy: 89.71	Elapsed: 18.3 min
+[14:06:50] Train (epoch 4/50) [100/1000 (10%)]	Lr: 0.010000	Loss: 0.200127	Accuracy: 89.77	Elapsed: 19.2 min
+[14:07:29] Train (epoch 4/50) [200/1000 (20%)]	Lr: 0.010000	Loss: 0.197162	Accuracy: 88.29	Elapsed: 19.8 min
+[14:08:09] Train (epoch 4/50) [300/1000 (30%)]	Lr: 0.010000	Loss: 0.203224	Accuracy: 91.44	Elapsed: 20.5 min
+[14:08:47] Train (epoch 4/50) [400/1000 (40%)]	Lr: 0.010000	Loss: 0.158358	Accuracy: 95.49	Elapsed: 21.1 min
+[14:09:27] Train (epoch 4/50) [500/1000 (50%)]	Lr: 0.010000	Loss: 0.165309	Accuracy: 95.19	Elapsed: 21.8 min
+[14:10:07] Train (epoch 4/50) [600/1000 (60%)]	Lr: 0.010000	Loss: 0.240224	Accuracy: 91.48	Elapsed: 22.4 min
+[14:10:46] Train (epoch 4/50) [700/1000 (70%)]	Lr: 0.010000	Loss: 0.204394	Accuracy: 82.84	Elapsed: 23.1 min
+[14:11:25] Train (epoch 4/50) [800/1000 (80%)]	Lr: 0.010000	Loss: 0.175518	Accuracy: 93.19	Elapsed: 23.7 min
+[14:12:00] Train (epoch 4/50) [900/1000 (90%)]	Lr: 0.010000	Loss: 0.193389	Accuracy: 82.32	Elapsed: 24.3 min
+Confusion matrix :
+[[4088948   72984  100683   30111    8384    1591]
+ [ 427276 2152407   16274    6900    1593  132287]
+ [  49641   20322 1051428  158028     133       0]
+ [  21823    1900  117322 1318120       9       0]
+ [  40416    3576     233     144  101378       0]
+ [  24537   20505      19      36     242       0]]
+9969250 pixels processed
+Total accuracy : 87.39
+roads: 0.9503
+buildings: 0.7865
+low veg.: 0.8217
+trees: 0.9033
+cars: 0.6956
+clutter: 0.0000
+---
+F1Score :
+roads: 0.9132
+buildings: 0.8595
+low veg.: 0.8197
+trees: 0.8869
+cars: 0.7874
+clutter: 0.0000
+mean F1Score: 0.8533
+---
+Kappa: 0.8191
+[0.84024187 0.75363757 0.69443221 0.79673935 0.64940938 0.        ]
+mean MIoU: 0.7469
+---
+Validation @ epoch 4 iter 4000: mIoU 0.7469 (96.2 s)  (best 0.7599)
+[14:14:02] Train (epoch 5/50) [0/1000 (0%)]	Lr: 0.010000	Loss: 0.228619	Accuracy: 90.54	Elapsed: 26.3 min
+[14:14:29] Train (epoch 5/50) [100/1000 (10%)]	Lr: 0.010000	Loss: 0.192314	Accuracy: 92.40	Elapsed: 26.8 min
+[14:14:57] Train (epoch 5/50) [200/1000 (20%)]	Lr: 0.010000	Loss: 0.177157	Accuracy: 88.55	Elapsed: 27.3 min
+[14:15:24] Train (epoch 5/50) [300/1000 (30%)]	Lr: 0.010000	Loss: 0.442267	Accuracy: 67.16	Elapsed: 27.7 min
+[14:15:52] Train (epoch 5/50) [400/1000 (40%)]	Lr: 0.010000	Loss: 0.247142	Accuracy: 85.65	Elapsed: 28.2 min
+[14:16:19] Train (epoch 5/50) [500/1000 (50%)]	Lr: 0.010000	Loss: 0.294819	Accuracy: 85.80	Elapsed: 28.6 min
+[14:16:47] Train (epoch 5/50) [600/1000 (60%)]	Lr: 0.010000	Loss: 0.234740	Accuracy: 88.02	Elapsed: 29.1 min
+[14:17:14] Train (epoch 5/50) [700/1000 (70%)]	Lr: 0.010000	Loss: 0.231862	Accuracy: 93.87	Elapsed: 29.6 min
+[14:17:42] Train (epoch 5/50) [800/1000 (80%)]	Lr: 0.010000	Loss: 0.198399	Accuracy: 92.77	Elapsed: 30.0 min
+[14:18:10] Train (epoch 5/50) [900/1000 (90%)]	Lr: 0.010000	Loss: 0.169296	Accuracy: 94.56	Elapsed: 30.5 min
+Confusion matrix :
+[[4060931  110722   93050   29024    8974       0]
+ [ 456363 2258168   14536    5921    1749       0]
+ [  50593   25355 1040306  163298       0       0]
+ [  18097    3520  109068 1328478      11       0]
+ [  35270    4326     222      40  105889       0]
+ [  12738   32470      67      45      19       0]]
+9969250 pixels processed
+Total accuracy : 88.21
+roads: 0.9438
+buildings: 0.8251
+low veg.: 0.8130
+trees: 0.9104
+cars: 0.7265
+clutter: 0.0000
+---
+F1Score :
+roads: 0.9088
+buildings: 0.8733
+low veg.: 0.8202
+trees: 0.8898
+cars: 0.8071
+clutter: 0.0000
+mean F1Score: 0.8599
+---
+Kappa: 0.8300
+[0.8328813  0.77516898 0.69516169 0.80149406 0.67660703 0.        ]
+mean MIoU: 0.7563
+---
+Validation @ epoch 5 iter 5000: mIoU 0.7563 (97.8 s)  (best 0.7599)
+[14:20:15] Train (epoch 6/50) [0/1000 (0%)]	Lr: 0.010000	Loss: 0.197687	Accuracy: 87.39	Elapsed: 32.6 min
+[14:20:41] Train (epoch 6/50) [100/1000 (10%)]	Lr: 0.010000	Loss: 0.248325	Accuracy: 85.57	Elapsed: 33.0 min
+[14:21:02] Train (epoch 6/50) [200/1000 (20%)]	Lr: 0.010000	Loss: 0.222371	Accuracy: 92.66	Elapsed: 33.4 min
+[14:21:22] Train (epoch 6/50) [300/1000 (30%)]	Lr: 0.010000	Loss: 0.213385	Accuracy: 95.35	Elapsed: 33.7 min
+[14:21:43] Train (epoch 6/50) [400/1000 (40%)]	Lr: 0.010000	Loss: 0.198471	Accuracy: 92.29	Elapsed: 34.0 min
+[14:22:03] Train (epoch 6/50) [500/1000 (50%)]	Lr: 0.010000	Loss: 0.190777	Accuracy: 94.25	Elapsed: 34.4 min
+[14:22:23] Train (epoch 6/50) [600/1000 (60%)]	Lr: 0.010000	Loss: 0.176115	Accuracy: 84.60	Elapsed: 34.7 min
+[14:22:43] Train (epoch 6/50) [700/1000 (70%)]	Lr: 0.010000	Loss: 0.172108	Accuracy: 91.37	Elapsed: 35.0 min
+[14:23:04] Train (epoch 6/50) [800/1000 (80%)]	Lr: 0.010000	Loss: 0.155475	Accuracy: 94.71	Elapsed: 35.4 min
+[14:23:24] Train (epoch 6/50) [900/1000 (90%)]	Lr: 0.010000	Loss: 0.144532	Accuracy: 89.28	Elapsed: 35.7 min
+Confusion matrix :
+[[4096436   83819   90373   21651   10422       0]
+ [ 363781 2351017   14119    5999    1821       0]
+ [  72916   15386 1094781   96292     177       0]
+ [  20709    2453  160147 1275822      43       0]
+ [  29573    5282     238      39  110615       0]
+ [  14809   30482      19      29       0       0]]
+9969250 pixels processed
+Total accuracy : 89.56
+roads: 0.9521
+buildings: 0.8591
+low veg.: 0.8556
+trees: 0.8743
+cars: 0.7590
+clutter: 0.0000
+---
+F1Score :
+roads: 0.9205
+buildings: 0.8999
+low veg.: 0.8296
+trees: 0.8925
+cars: 0.8230
+clutter: 0.0000
+mean F1Score: 0.8731
+---
+Kappa: 0.8496
+[0.85262678 0.81798432 0.70884938 0.80585832 0.69916567 0.        ]
+mean MIoU: 0.7769
+---
+Validation @ epoch 6 iter 6000: mIoU 0.7769 (74.3 s)  -> new best, saved to outputs\p2\weights\ViT_Vaihingen_g09_best.pth  (best 0.7769)
+[14:24:59] Train (epoch 7/50) [0/1000 (0%)]	Lr: 0.010000	Loss: 0.176382	Accuracy: 91.25	Elapsed: 37.3 min
+[14:25:20] Train (epoch 7/50) [100/1000 (10%)]	Lr: 0.010000	Loss: 0.210587	Accuracy: 89.52	Elapsed: 37.6 min
+[14:25:40] Train (epoch 7/50) [200/1000 (20%)]	Lr: 0.010000	Loss: 0.207319	Accuracy: 88.17	Elapsed: 38.0 min
+[14:26:01] Train (epoch 7/50) [300/1000 (30%)]	Lr: 0.010000	Loss: 0.188934	Accuracy: 97.52	Elapsed: 38.3 min
+[14:26:21] Train (epoch 7/50) [400/1000 (40%)]	Lr: 0.010000	Loss: 0.193925	Accuracy: 97.39	Elapsed: 38.7 min
+[14:26:41] Train (epoch 7/50) [500/1000 (50%)]	Lr: 0.010000	Loss: 0.130976	Accuracy: 94.77	Elapsed: 39.0 min
+[14:27:01] Train (epoch 7/50) [600/1000 (60%)]	Lr: 0.010000	Loss: 0.189577	Accuracy: 92.04	Elapsed: 39.3 min
+[14:27:22] Train (epoch 7/50) [700/1000 (70%)]	Lr: 0.010000	Loss: 0.131569	Accuracy: 94.55	Elapsed: 39.7 min
+[14:27:42] Train (epoch 7/50) [800/1000 (80%)]	Lr: 0.010000	Loss: 0.184285	Accuracy: 91.44	Elapsed: 40.0 min
+[14:28:02] Train (epoch 7/50) [900/1000 (90%)]	Lr: 0.010000	Loss: 0.245680	Accuracy: 87.88	Elapsed: 40.4 min
+Confusion matrix :
+[[4095979   64444  111630   23106    7542       0]
+ [ 471474 2229343   24590    7319    3429     582]
+ [  54718   15825 1055344  153501     164       0]
+ [  26933    1354  104789 1326020      78       0]
+ [  33200    2339     698       8  109502       0]
+ [  18566   25616     918      13     209      17]]
+9969250 pixels processed
+Total accuracy : 88.43
+roads: 0.9520
+buildings: 0.8146
+low veg.: 0.8248
+trees: 0.9087
+cars: 0.7513
+clutter: 0.0004
+---
+F1Score :
+roads: 0.9099
+buildings: 0.8784
+low veg.: 0.8189
+trees: 0.8932
+cars: 0.8213
+clutter: 0.0007
+mean F1Score: 0.8643
+---
+Kappa: 0.8331
+[8.34620930e-01 7.83238327e-01 6.93312276e-01 8.07012995e-01
+ 6.96715001e-01 3.70200997e-04]
+mean MIoU: 0.7630
+---
+Validation @ epoch 7 iter 7000: mIoU 0.7630 (74.2 s)  (best 0.7769)
+[14:29:37] Train (epoch 8/50) [0/1000 (0%)]	Lr: 0.010000	Loss: 0.160822	Accuracy: 95.93	Elapsed: 41.9 min
+[14:29:57] Train (epoch 8/50) [100/1000 (10%)]	Lr: 0.010000	Loss: 0.186556	Accuracy: 96.54	Elapsed: 42.3 min
+[14:30:17] Train (epoch 8/50) [200/1000 (20%)]	Lr: 0.010000	Loss: 0.201163	Accuracy: 97.75	Elapsed: 42.6 min
+[14:30:38] Train (epoch 8/50) [300/1000 (30%)]	Lr: 0.010000	Loss: 0.221218	Accuracy: 88.13	Elapsed: 43.0 min
+[14:30:59] Train (epoch 8/50) [400/1000 (40%)]	Lr: 0.010000	Loss: 0.139742	Accuracy: 93.02	Elapsed: 43.3 min
+[14:31:19] Train (epoch 8/50) [500/1000 (50%)]	Lr: 0.010000	Loss: 0.166651	Accuracy: 91.22	Elapsed: 43.6 min
+[14:31:39] Train (epoch 8/50) [600/1000 (60%)]	Lr: 0.010000	Loss: 0.415528	Accuracy: 94.26	Elapsed: 44.0 min
+[14:31:59] Train (epoch 8/50) [700/1000 (70%)]	Lr: 0.010000	Loss: 0.281845	Accuracy: 92.58	Elapsed: 44.3 min
+[14:32:20] Train (epoch 8/50) [800/1000 (80%)]	Lr: 0.010000	Loss: 0.215715	Accuracy: 87.40	Elapsed: 44.6 min
+[14:32:40] Train (epoch 8/50) [900/1000 (90%)]	Lr: 0.010000	Loss: 0.227996	Accuracy: 92.15	Elapsed: 45.0 min
+Confusion matrix :
+[[4049717  124962   93007   24366   10649       0]
+ [ 336156 2314946   13208    5935    1839   64653]
+ [  60168   36759 1066771  115766      88       0]
+ [  19567    3145  149053 1287371      38       0]
+ [  29465    4798     371      39  111074       0]
+ [  20994   24291       0      13      41       0]]
+9969250 pixels processed
+Total accuracy : 88.57
+roads: 0.9412
+buildings: 0.8459
+low veg.: 0.8337
+trees: 0.8823
+cars: 0.7621
+clutter: 0.0000
+---
+F1Score :
+roads: 0.9184
+buildings: 0.8826
+low veg.: 0.8200
+trees: 0.8901
+cars: 0.8244
+clutter: 0.0000
+mean F1Score: 0.8671
+---
+Kappa: 0.8361
+[0.84916622 0.7898974  0.69487836 0.80195391 0.70121589 0.        ]
+mean MIoU: 0.7674
+---
+Validation @ epoch 8 iter 8000: mIoU 0.7674 (74.3 s)  (best 0.7769)
+[14:34:15] Train (epoch 9/50) [0/1000 (0%)]	Lr: 0.010000	Loss: 0.214681	Accuracy: 94.65	Elapsed: 46.6 min
+[14:34:35] Train (epoch 9/50) [100/1000 (10%)]	Lr: 0.010000	Loss: 0.155693	Accuracy: 93.48	Elapsed: 46.9 min
+[14:34:55] Train (epoch 9/50) [200/1000 (20%)]	Lr: 0.010000	Loss: 0.226886	Accuracy: 88.04	Elapsed: 47.2 min
+[14:35:16] Train (epoch 9/50) [300/1000 (30%)]	Lr: 0.010000	Loss: 0.160726	Accuracy: 95.39	Elapsed: 47.6 min
+[14:35:36] Train (epoch 9/50) [400/1000 (40%)]	Lr: 0.010000	Loss: 0.145242	Accuracy: 96.34	Elapsed: 47.9 min
+[14:35:56] Train (epoch 9/50) [500/1000 (50%)]	Lr: 0.010000	Loss: 0.166975	Accuracy: 93.57	Elapsed: 48.3 min
+[14:36:17] Train (epoch 9/50) [600/1000 (60%)]	Lr: 0.010000	Loss: 0.185182	Accuracy: 87.89	Elapsed: 48.6 min
+[14:36:37] Train (epoch 9/50) [700/1000 (70%)]	Lr: 0.010000	Loss: 0.180502	Accuracy: 94.38	Elapsed: 48.9 min
+[14:36:57] Train (epoch 9/50) [800/1000 (80%)]	Lr: 0.010000	Loss: 0.628155	Accuracy: 65.58	Elapsed: 49.3 min
+[14:37:18] Train (epoch 9/50) [900/1000 (90%)]	Lr: 0.010000	Loss: 0.178654	Accuracy: 94.05	Elapsed: 49.6 min
+Confusion matrix :
+[[4075334   84391  114960   24915    3101       0]
+ [ 553206 2096694   16488    6142    1083   63124]
+ [  61236   22249 1072057  123976      34       0]
+ [  19835    1399  151543 1286397       0       0]
+ [  61459    1999    1244      68   80977       0]
+ [  32200   12883     239      17       0       0]]
+9969250 pixels processed
+Total accuracy : 86.38
+roads: 0.9472
+buildings: 0.7661
+low veg.: 0.8378
+trees: 0.8816
+cars: 0.5556
+clutter: 0.0000
+---
+F1Score :
+roads: 0.8951
+buildings: 0.8461
+low veg.: 0.8134
+trees: 0.8870
+cars: 0.7013
+clutter: 0.0000
+mean F1Score: 0.8286
+---
+Kappa: 0.8032
+[0.81010298 0.73319747 0.68544704 0.79687999 0.53997266 0.        ]
+mean MIoU: 0.7131
+---
+Validation @ epoch 9 iter 9000: mIoU 0.7131 (74.6 s)  (best 0.7769)
+[14:38:52] Train (epoch 10/50) [0/1000 (0%)]	Lr: 0.010000	Loss: 0.162919	Accuracy: 89.80	Elapsed: 51.2 min
+[14:39:13] Train (epoch 10/50) [100/1000 (10%)]	Lr: 0.010000	Loss: 0.186820	Accuracy: 93.01	Elapsed: 51.5 min
+[14:39:33] Train (epoch 10/50) [200/1000 (20%)]	Lr: 0.010000	Loss: 0.236914	Accuracy: 93.93	Elapsed: 51.9 min
+[14:39:54] Train (epoch 10/50) [300/1000 (30%)]	Lr: 0.010000	Loss: 0.197619	Accuracy: 79.21	Elapsed: 52.2 min
+[14:40:14] Train (epoch 10/50) [400/1000 (40%)]	Lr: 0.010000	Loss: 0.163834	Accuracy: 91.43	Elapsed: 52.6 min
+[14:40:35] Train (epoch 10/50) [500/1000 (50%)]	Lr: 0.010000	Loss: 0.204097	Accuracy: 94.53	Elapsed: 52.9 min
+[14:40:55] Train (epoch 10/50) [600/1000 (60%)]	Lr: 0.010000	Loss: 0.206680	Accuracy: 91.52	Elapsed: 53.2 min
+[14:41:15] Train (epoch 10/50) [700/1000 (70%)]	Lr: 0.010000	Loss: 0.185867	Accuracy: 91.04	Elapsed: 53.6 min
+[14:41:36] Train (epoch 10/50) [800/1000 (80%)]	Lr: 0.010000	Loss: 0.160912	Accuracy: 94.54	Elapsed: 53.9 min
+[14:41:56] Train (epoch 10/50) [900/1000 (90%)]	Lr: 0.010000	Loss: 0.164964	Accuracy: 93.36	Elapsed: 54.3 min
+Confusion matrix :
+[[4102893   60718  105225   22595   11152     118]
+ [ 633624 2066558   13813    5673    4376   12693]
+ [  57646   17071 1062819  141816     200       0]
+ [  29532    2252  138382 1288608     400       0]
+ [  33330    3159     301      33  108924       0]
+ [  33717   11592       0       0       9      21]]
+9969250 pixels processed
+Total accuracy : 86.56
+roads: 0.9536
+buildings: 0.7551
+low veg.: 0.8306
+trees: 0.8831
+cars: 0.7473
+clutter: 0.0005
+---
+F1Score :
+roads: 0.8926
+buildings: 0.8438
+low veg.: 0.8175
+trees: 0.8832
+cars: 0.8044
+clutter: 0.0007
+mean F1Score: 0.8483
+---
+Kappa: 0.8053
+[8.05982261e-01 7.29838190e-01 6.91366465e-01 7.90901073e-01
+ 6.72852166e-01 3.61134996e-04]
+mean MIoU: 0.7382
+---
+Validation @ epoch 10 iter 10000: mIoU 0.7382 (74.9 s)  (best 0.7769)
+[14:43:31] Train (epoch 11/50) [0/1000 (0%)]	Lr: 0.010000	Loss: 0.115323	Accuracy: 93.90	Elapsed: 55.8 min
+[14:43:52] Train (epoch 11/50) [100/1000 (10%)]	Lr: 0.010000	Loss: 0.188570	Accuracy: 92.83	Elapsed: 56.2 min
+[14:44:12] Train (epoch 11/50) [200/1000 (20%)]	Lr: 0.010000	Loss: 0.227828	Accuracy: 91.48	Elapsed: 56.5 min
+[14:44:32] Train (epoch 11/50) [300/1000 (30%)]	Lr: 0.010000	Loss: 0.214040	Accuracy: 95.02	Elapsed: 56.9 min
+[14:44:53] Train (epoch 11/50) [400/1000 (40%)]	Lr: 0.010000	Loss: 0.199931	Accuracy: 87.33	Elapsed: 57.2 min
+[14:45:13] Train (epoch 11/50) [500/1000 (50%)]	Lr: 0.010000	Loss: 0.189534	Accuracy: 94.44	Elapsed: 57.5 min
+[14:45:34] Train (epoch 11/50) [600/1000 (60%)]	Lr: 0.010000	Loss: 0.225006	Accuracy: 94.04	Elapsed: 57.9 min
+[14:45:54] Train (epoch 11/50) [700/1000 (70%)]	Lr: 0.010000	Loss: 0.225733	Accuracy: 87.34	Elapsed: 58.2 min
+[14:46:14] Train (epoch 11/50) [800/1000 (80%)]	Lr: 0.010000	Loss: 0.152886	Accuracy: 90.78	Elapsed: 58.6 min
+[14:46:34] Train (epoch 11/50) [900/1000 (90%)]	Lr: 0.010000	Loss: 0.201680	Accuracy: 87.18	Elapsed: 58.9 min
+Confusion matrix :
+[[4045528   91638  128688   28473    8374       0]
+ [ 421403 2222863   26354    6932    3127   56058]
+ [  42783   10205 1119603  106795     166       0]
+ [  15741    1106  159230 1283044      53       0]
+ [  31384    3723     376     100  110164       0]
+ [  33287   10540      12      46    1454       0]]
+9969250 pixels processed
+Total accuracy : 88.08
+roads: 0.9402
+buildings: 0.8122
+low veg.: 0.8750
+trees: 0.8793
+cars: 0.7559
+clutter: 0.0000
+---
+F1Score :
+roads: 0.9098
+buildings: 0.8757
+low veg.: 0.8251
+trees: 0.8896
+cars: 0.8188
+clutter: 0.0000
+mean F1Score: 0.8638
+---
+Kappa: 0.8291
+[0.83459428 0.77887271 0.70229242 0.80114142 0.69319977 0.        ]
+mean MIoU: 0.7620
+---
+Validation @ epoch 11 iter 11000: mIoU 0.7620 (74.9 s)  (best 0.7769)
+[14:48:09] Train (epoch 12/50) [0/1000 (0%)]	Lr: 0.010000	Loss: 0.184697	Accuracy: 86.43	Elapsed: 60.5 min
+[14:48:30] Train (epoch 12/50) [100/1000 (10%)]	Lr: 0.010000	Loss: 0.195315	Accuracy: 89.48	Elapsed: 60.8 min
+[14:48:50] Train (epoch 12/50) [200/1000 (20%)]	Lr: 0.010000	Loss: 0.187634	Accuracy: 87.75	Elapsed: 61.2 min
+[14:49:10] Train (epoch 12/50) [300/1000 (30%)]	Lr: 0.010000	Loss: 0.171831	Accuracy: 88.12	Elapsed: 61.5 min
+[14:49:31] Train (epoch 12/50) [400/1000 (40%)]	Lr: 0.010000	Loss: 0.147922	Accuracy: 99.87	Elapsed: 61.8 min
+[14:49:51] Train (epoch 12/50) [500/1000 (50%)]	Lr: 0.010000	Loss: 0.167275	Accuracy: 94.99	Elapsed: 62.2 min
+[14:50:12] Train (epoch 12/50) [600/1000 (60%)]	Lr: 0.010000	Loss: 0.188971	Accuracy: 90.64	Elapsed: 62.5 min
+[14:50:32] Train (epoch 12/50) [700/1000 (70%)]	Lr: 0.010000	Loss: 0.178020	Accuracy: 90.76	Elapsed: 62.9 min
+[14:50:53] Train (epoch 12/50) [800/1000 (80%)]	Lr: 0.010000	Loss: 0.205760	Accuracy: 93.63	Elapsed: 63.2 min
+[14:51:13] Train (epoch 12/50) [900/1000 (90%)]	Lr: 0.010000	Loss: 0.203399	Accuracy: 87.55	Elapsed: 63.5 min
+Confusion matrix :
+[[4056399   49614  136143   55713    4832       0]
+ [ 671340 1967327   17967    9897    2807   67399]
+ [  46747   19055 1027258  186394      98       0]
+ [   8625    1835  138040 1310669       5       0]
+ [  50874    6850    2703     732   84588       0]
+ [  31698   13459      13     169       0       0]]
+9969250 pixels processed
+Total accuracy : 84.72
+roads: 0.9428
+buildings: 0.7189
+low veg.: 0.8028
+trees: 0.8982
+cars: 0.5804
+clutter: 0.0000
+---
+F1Score :
+roads: 0.8849
+buildings: 0.8206
+low veg.: 0.7897
+trees: 0.8672
+cars: 0.7106
+clutter: 0.0000
+mean F1Score: 0.8146
+---
+Kappa: 0.7794
+[0.79350761 0.6957709  0.6524684  0.76554236 0.55110138 0.        ]
+mean MIoU: 0.6917
+---
+Validation @ epoch 12 iter 12000: mIoU 0.6917 (74.7 s)  (best 0.7769)
+[14:52:48] Train (epoch 13/50) [0/1000 (0%)]	Lr: 0.010000	Loss: 0.251611	Accuracy: 91.10	Elapsed: 65.1 min
+[14:53:08] Train (epoch 13/50) [100/1000 (10%)]	Lr: 0.010000	Loss: 0.172916	Accuracy: 93.24	Elapsed: 65.5 min
+[14:53:29] Train (epoch 13/50) [200/1000 (20%)]	Lr: 0.010000	Loss: 0.183142	Accuracy: 92.54	Elapsed: 65.8 min
+[14:53:49] Train (epoch 13/50) [300/1000 (30%)]	Lr: 0.010000	Loss: 0.225148	Accuracy: 97.56	Elapsed: 66.1 min
+[14:54:09] Train (epoch 13/50) [400/1000 (40%)]	Lr: 0.010000	Loss: 0.188598	Accuracy: 93.03	Elapsed: 66.5 min
+[14:54:30] Train (epoch 13/50) [500/1000 (50%)]	Lr: 0.010000	Loss: 0.212226	Accuracy: 94.52	Elapsed: 66.8 min
+[14:54:50] Train (epoch 13/50) [600/1000 (60%)]	Lr: 0.010000	Loss: 0.183326	Accuracy: 90.59	Elapsed: 67.2 min
+[14:55:11] Train (epoch 13/50) [700/1000 (70%)]	Lr: 0.010000	Loss: 0.205933	Accuracy: 91.96	Elapsed: 67.5 min
+[14:55:31] Train (epoch 13/50) [800/1000 (80%)]	Lr: 0.010000	Loss: 0.153594	Accuracy: 96.30	Elapsed: 67.8 min
+[14:55:52] Train (epoch 13/50) [900/1000 (90%)]	Lr: 0.010000	Loss: 0.223867	Accuracy: 93.35	Elapsed: 68.2 min
+Confusion matrix :
+[[4031849  124278   84988   33287   28299       0]
+ [ 409533 2232774   17250   11180    9491   56509]
+ [  83735   13186  966204  212422    2247    1758]
+ [  21240     343   86844 1350574     173       0]
+ [  26020    5126     259     109  114233       0]
+ [  28196    9505       0       1    7637       0]]
+9969250 pixels processed
+Total accuracy : 87.22
+roads: 0.9371
+buildings: 0.8159
+low veg.: 0.7551
+trees: 0.9256
+cars: 0.7838
+clutter: 0.0000
+---
+F1Score :
+roads: 0.9057
+buildings: 0.8718
+low veg.: 0.7936
+trees: 0.8808
+cars: 0.7422
+clutter: 0.0000
+mean F1Score: 0.8388
+---
+Kappa: 0.8166
+[0.82765289 0.77280677 0.65777698 0.78696845 0.59006477 0.        ]
+mean MIoU: 0.7271
+---
+Validation @ epoch 13 iter 13000: mIoU 0.7271 (74.5 s)  (best 0.7769)
+[14:57:27] Train (epoch 14/50) [0/1000 (0%)]	Lr: 0.010000	Loss: 0.215289	Accuracy: 94.37	Elapsed: 69.8 min
+[14:57:48] Train (epoch 14/50) [100/1000 (10%)]	Lr: 0.010000	Loss: 0.311698	Accuracy: 84.22	Elapsed: 70.1 min
+[14:58:08] Train (epoch 14/50) [200/1000 (20%)]	Lr: 0.010000	Loss: 0.197888	Accuracy: 86.59	Elapsed: 70.5 min
+[14:58:29] Train (epoch 14/50) [300/1000 (30%)]	Lr: 0.010000	Loss: 0.156969	Accuracy: 95.61	Elapsed: 70.8 min
+[14:58:49] Train (epoch 14/50) [400/1000 (40%)]	Lr: 0.010000	Loss: 0.143154	Accuracy: 98.86	Elapsed: 71.1 min
+[14:59:09] Train (epoch 14/50) [500/1000 (50%)]	Lr: 0.010000	Loss: 0.225706	Accuracy: 87.87	Elapsed: 71.5 min
+[14:59:29] Train (epoch 14/50) [600/1000 (60%)]	Lr: 0.010000	Loss: 0.253920	Accuracy: 89.52	Elapsed: 71.8 min
+[14:59:50] Train (epoch 14/50) [700/1000 (70%)]	Lr: 0.010000	Loss: 0.193219	Accuracy: 91.32	Elapsed: 72.1 min
+[15:00:10] Train (epoch 14/50) [800/1000 (80%)]	Lr: 0.010000	Loss: 0.299254	Accuracy: 90.37	Elapsed: 72.5 min
+[15:00:30] Train (epoch 14/50) [900/1000 (90%)]	Lr: 0.010000	Loss: 0.214627	Accuracy: 92.11	Elapsed: 72.8 min
+Confusion matrix :
+[[4064119  105933  111121   15638    5890       0]
+ [ 498353 2196303   32523    4987    4571       0]
+ [  70530   31681 1042275  134934     132       0]
+ [  27707    2617  160211 1268630       9       0]
+ [  46213    2561    2220      45   94708       0]
+ [  32249   11527      36       3    1524       0]]
+9969250 pixels processed
+Total accuracy : 86.93
+roads: 0.9446
+buildings: 0.8025
+low veg.: 0.8146
+trees: 0.8694
+cars: 0.6498
+clutter: 0.0000
+---
+F1Score :
+roads: 0.8990
+buildings: 0.8634
+low veg.: 0.7932
+trees: 0.8800
+cars: 0.7499
+clutter: 0.0000
+mean F1Score: 0.8371
+---
+Kappa: 0.8110
+[0.81645654 0.75968885 0.6573118  0.78563595 0.59989992 0.        ]
+mean MIoU: 0.7238
+---
+Validation @ epoch 14 iter 14000: mIoU 0.7238 (74.2 s)  (best 0.7769)
+[15:02:05] Train (epoch 15/50) [0/1000 (0%)]	Lr: 0.010000	Loss: 0.240473	Accuracy: 95.12	Elapsed: 74.4 min
+[15:02:25] Train (epoch 15/50) [100/1000 (10%)]	Lr: 0.010000	Loss: 0.177291	Accuracy: 90.07	Elapsed: 74.7 min
+[15:02:46] Train (epoch 15/50) [200/1000 (20%)]	Lr: 0.010000	Loss: 0.142655	Accuracy: 96.73	Elapsed: 75.1 min
+[15:03:06] Train (epoch 15/50) [300/1000 (30%)]	Lr: 0.010000	Loss: 0.196946	Accuracy: 92.02	Elapsed: 75.4 min
+[15:03:26] Train (epoch 15/50) [400/1000 (40%)]	Lr: 0.010000	Loss: 0.223008	Accuracy: 92.80	Elapsed: 75.8 min
+[15:03:46] Train (epoch 15/50) [500/1000 (50%)]	Lr: 0.010000	Loss: 0.182665	Accuracy: 94.94	Elapsed: 76.1 min
+[15:04:06] Train (epoch 15/50) [600/1000 (60%)]	Lr: 0.010000	Loss: 0.215134	Accuracy: 88.91	Elapsed: 76.4 min
+[15:04:26] Train (epoch 15/50) [700/1000 (70%)]	Lr: 0.010000	Loss: 0.156007	Accuracy: 90.45	Elapsed: 76.8 min
+[15:04:47] Train (epoch 15/50) [800/1000 (80%)]	Lr: 0.010000	Loss: 0.187334	Accuracy: 94.81	Elapsed: 77.1 min
+[15:05:08] Train (epoch 15/50) [900/1000 (90%)]	Lr: 0.010000	Loss: 0.165104	Accuracy: 93.14	Elapsed: 77.4 min
+Confusion matrix :
+[[3931120  256084   77171   34672    3654       0]
+ [ 540286 2167861   16369    8378    3843       0]
+ [ 106801   17030  946664  209000      57       0]
+ [  29806     994   88879 1339485      10       0]
+ [  52512    3204    1633      33   88365       0]
+ [  33204   10881       0      23    1231       0]]
+9969250 pixels processed
+Total accuracy : 85.00
+roads: 0.9136
+buildings: 0.7921
+low veg.: 0.7398
+trees: 0.9180
+cars: 0.6063
+clutter: 0.0000
+---
+F1Score :
+roads: 0.8739
+buildings: 0.8350
+low veg.: 0.7855
+trees: 0.8781
+cars: 0.7276
+clutter: 0.0000
+mean F1Score: 0.8200
+---
+Kappa: 0.7829
+[0.77608675 0.71666485 0.64680337 0.78273865 0.57178631 0.        ]
+mean MIoU: 0.6988
+---
+Validation @ epoch 15 iter 15000: mIoU 0.6988 (74.1 s)  (best 0.7769)
+[15:06:42] Train (epoch 16/50) [0/1000 (0%)]	Lr: 0.010000	Loss: 0.211202	Accuracy: 97.22	Elapsed: 79.0 min
+[15:07:02] Train (epoch 16/50) [100/1000 (10%)]	Lr: 0.010000	Loss: 0.169663	Accuracy: 91.49	Elapsed: 79.3 min
+[15:07:22] Train (epoch 16/50) [200/1000 (20%)]	Lr: 0.010000	Loss: 0.182574	Accuracy: 93.95	Elapsed: 79.7 min
+[15:07:43] Train (epoch 16/50) [300/1000 (30%)]	Lr: 0.010000	Loss: 0.176586	Accuracy: 83.03	Elapsed: 80.0 min
+[15:08:03] Train (epoch 16/50) [400/1000 (40%)]	Lr: 0.010000	Loss: 0.173846	Accuracy: 96.89	Elapsed: 80.4 min
+[15:08:23] Train (epoch 16/50) [500/1000 (50%)]	Lr: 0.010000	Loss: 0.200452	Accuracy: 95.73	Elapsed: 80.7 min
+[15:08:43] Train (epoch 16/50) [600/1000 (60%)]	Lr: 0.010000	Loss: 0.186734	Accuracy: 99.86	Elapsed: 81.0 min
+[15:09:03] Train (epoch 16/50) [700/1000 (70%)]	Lr: 0.010000	Loss: 0.465576	Accuracy: 79.05	Elapsed: 81.4 min
+[15:09:24] Train (epoch 16/50) [800/1000 (80%)]	Lr: 0.010000	Loss: 0.233244	Accuracy: 92.64	Elapsed: 81.7 min
+[15:09:44] Train (epoch 16/50) [900/1000 (90%)]	Lr: 0.010000	Loss: 0.260897	Accuracy: 90.92	Elapsed: 82.1 min
+Confusion matrix :
+[[4078148   99166   84367   35083    5937       0]
+ [ 607894 2060149   14658    6961    4998   42077]
+ [  89483   25818  966806  197350      95       0]
+ [  16258     908   89471 1352537       0       0]
+ [  45132    3046    1016     131   96422       0]
+ [  30954   12311       1      25    2048       0]]
+9969250 pixels processed
+Total accuracy : 85.80
+roads: 0.9478
+buildings: 0.7528
+low veg.: 0.7556
+trees: 0.9269
+cars: 0.6616
+clutter: 0.0000
+---
+F1Score :
+roads: 0.8894
+buildings: 0.8344
+low veg.: 0.7938
+trees: 0.8865
+cars: 0.7555
+clutter: 0.0000
+mean F1Score: 0.8319
+---
+Kappa: 0.7943
+[0.8008268  0.7158301  0.65810975 0.79620762 0.60709586 0.        ]
+mean MIoU: 0.7156
+---
+Validation @ epoch 16 iter 16000: mIoU 0.7156 (74.1 s)  (best 0.7769)
+[15:11:19] Train (epoch 17/50) [0/1000 (0%)]	Lr: 0.010000	Loss: 0.185704	Accuracy: 95.34	Elapsed: 83.6 min
+[15:11:39] Train (epoch 17/50) [100/1000 (10%)]	Lr: 0.010000	Loss: 0.148873	Accuracy: 91.47	Elapsed: 84.0 min
+[15:11:59] Train (epoch 17/50) [200/1000 (20%)]	Lr: 0.010000	Loss: 0.186809	Accuracy: 88.86	Elapsed: 84.3 min
+[15:12:20] Train (epoch 17/50) [300/1000 (30%)]	Lr: 0.010000	Loss: 0.250627	Accuracy: 89.41	Elapsed: 84.7 min
+[15:12:40] Train (epoch 17/50) [400/1000 (40%)]	Lr: 0.010000	Loss: 0.185475	Accuracy: 93.62	Elapsed: 85.0 min
+[15:13:00] Train (epoch 17/50) [500/1000 (50%)]	Lr: 0.010000	Loss: 0.250967	Accuracy: 94.38	Elapsed: 85.3 min
+[15:13:21] Train (epoch 17/50) [600/1000 (60%)]	Lr: 0.010000	Loss: 0.210059	Accuracy: 93.03	Elapsed: 85.7 min
+[15:13:41] Train (epoch 17/50) [700/1000 (70%)]	Lr: 0.010000	Loss: 0.257087	Accuracy: 91.76	Elapsed: 86.0 min
+[15:14:01] Train (epoch 17/50) [800/1000 (80%)]	Lr: 0.010000	Loss: 0.116231	Accuracy: 92.77	Elapsed: 86.3 min
+[15:14:21] Train (epoch 17/50) [900/1000 (90%)]	Lr: 0.010000	Loss: 0.190162	Accuracy: 93.94	Elapsed: 86.7 min
+Confusion matrix :
+[[4015906   83378  173728   24962    4727       0]
+ [ 606169 2062881   56286    7021    4380       0]
+ [  39700   10447 1054830  174357     218       0]
+ [  16315     949   96738 1345154      18       0]
+ [  46807    2427    2993     297   93223       0]
+ [  32962    9525     383       5    2464       0]]
+9969250 pixels processed
+Total accuracy : 85.98
+roads: 0.9333
+buildings: 0.7538
+low veg.: 0.8244
+trees: 0.9219
+cars: 0.6396
+clutter: 0.0000
+---
+F1Score :
+roads: 0.8865
+buildings: 0.8409
+low veg.: 0.7918
+trees: 0.8935
+cars: 0.7435
+clutter: 0.0000
+mean F1Score: 0.8312
+---
+Kappa: 0.7979
+[0.79607164 0.72548192 0.65530416 0.80750455 0.5916892  0.        ]
+mean MIoU: 0.7152
+---
+Validation @ epoch 17 iter 17000: mIoU 0.7152 (73.6 s)  (best 0.7769)
+[15:15:56] Train (epoch 18/50) [0/1000 (0%)]	Lr: 0.010000	Loss: 0.182574	Accuracy: 91.74	Elapsed: 88.2 min
+[15:16:16] Train (epoch 18/50) [100/1000 (10%)]	Lr: 0.010000	Loss: 0.239928	Accuracy: 94.84	Elapsed: 88.6 min
+[15:16:36] Train (epoch 18/50) [200/1000 (20%)]	Lr: 0.010000	Loss: 0.228332	Accuracy: 93.95	Elapsed: 88.9 min
+[15:16:57] Train (epoch 18/50) [300/1000 (30%)]	Lr: 0.010000	Loss: 0.186663	Accuracy: 91.78	Elapsed: 89.3 min
+[15:17:17] Train (epoch 18/50) [400/1000 (40%)]	Lr: 0.010000	Loss: 0.204606	Accuracy: 94.13	Elapsed: 89.6 min
+[15:17:37] Train (epoch 18/50) [500/1000 (50%)]	Lr: 0.010000	Loss: 0.206812	Accuracy: 94.36	Elapsed: 89.9 min
+[15:17:58] Train (epoch 18/50) [600/1000 (60%)]	Lr: 0.010000	Loss: 0.186567	Accuracy: 89.98	Elapsed: 90.3 min
+[15:18:18] Train (epoch 18/50) [700/1000 (70%)]	Lr: 0.010000	Loss: 0.220218	Accuracy: 89.66	Elapsed: 90.6 min
+[15:18:38] Train (epoch 18/50) [800/1000 (80%)]	Lr: 0.010000	Loss: 0.220526	Accuracy: 91.47	Elapsed: 90.9 min
+[15:18:58] Train (epoch 18/50) [900/1000 (90%)]	Lr: 0.010000	Loss: 0.232488	Accuracy: 91.96	Elapsed: 91.3 min
+Confusion matrix :
+[[4092121   99792   88889   19826    1943     130]
+ [ 636872 2045308   19013    5807    2858   26879]
+ [  92243   26686  995995  164627       1       0]
+ [  47073    3549  121063 1287360     129       0]
+ [  63225    1540    1158       7   79817       0]
+ [  36248    7513     453       0    1125       0]]
+9969250 pixels processed
+Total accuracy : 85.27
+roads: 0.9511
+buildings: 0.7474
+low veg.: 0.7784
+trees: 0.8823
+cars: 0.5476
+clutter: 0.0000
+---
+F1Score :
+roads: 0.8828
+buildings: 0.8312
+low veg.: 0.7948
+trees: 0.8767
+cars: 0.6892
+clutter: 0.0000
+mean F1Score: 0.8150
+---
+Kappa: 0.7856
+[0.79023463 0.71120937 0.65954343 0.7804826  0.5257933  0.        ]
+mean MIoU: 0.6935
+---
+Validation @ epoch 18 iter 18000: mIoU 0.6935 (74.1 s)  (best 0.7769)
+[15:20:33] Train (epoch 19/50) [0/1000 (0%)]	Lr: 0.010000	Loss: 0.187338	Accuracy: 96.76	Elapsed: 92.9 min
+[15:20:53] Train (epoch 19/50) [100/1000 (10%)]	Lr: 0.010000	Loss: 0.194048	Accuracy: 82.23	Elapsed: 93.2 min
+[15:21:13] Train (epoch 19/50) [200/1000 (20%)]	Lr: 0.010000	Loss: 0.199647	Accuracy: 93.21	Elapsed: 93.5 min
+[15:21:33] Train (epoch 19/50) [300/1000 (30%)]	Lr: 0.010000	Loss: 0.268366	Accuracy: 88.81	Elapsed: 93.9 min
+[15:21:54] Train (epoch 19/50) [400/1000 (40%)]	Lr: 0.010000	Loss: 0.237939	Accuracy: 93.03	Elapsed: 94.2 min
+[15:22:14] Train (epoch 19/50) [500/1000 (50%)]	Lr: 0.010000	Loss: 0.199258	Accuracy: 87.36	Elapsed: 94.6 min
+[15:22:35] Train (epoch 19/50) [600/1000 (60%)]	Lr: 0.010000	Loss: 0.184070	Accuracy: 95.90	Elapsed: 94.9 min
+[15:22:55] Train (epoch 19/50) [700/1000 (70%)]	Lr: 0.010000	Loss: 0.173491	Accuracy: 88.47	Elapsed: 95.2 min
+[15:23:15] Train (epoch 19/50) [800/1000 (80%)]	Lr: 0.010000	Loss: 0.201178	Accuracy: 89.78	Elapsed: 95.6 min
+[15:23:35] Train (epoch 19/50) [900/1000 (90%)]	Lr: 0.010000	Loss: 0.180408	Accuracy: 94.22	Elapsed: 95.9 min
+Confusion matrix :
+[[3493174  581791  137303   88281    2074      78]
+ [ 499343 2178690   40062   17839     803       0]
+ [  30437   13994  814282  420762      77       0]
+ [   6036     768   37489 1414881       0       0]
+ [  64631   10222    1365     663   68866       0]
+ [  21284   23112     640     278      25       0]]
+9969250 pixels processed
+Total accuracy : 79.94
+roads: 0.8119
+buildings: 0.7961
+low veg.: 0.6364
+trees: 0.9696
+cars: 0.4725
+clutter: 0.0000
+---
+F1Score :
+roads: 0.8300
+buildings: 0.7858
+low veg.: 0.7048
+trees: 0.8318
+cars: 0.6330
+clutter: 0.0000
+mean F1Score: 0.7571
+---
+Kappa: 0.7146
+[0.70935572 0.64714384 0.54415665 0.71207002 0.46303941 0.        ]
+mean MIoU: 0.6152
+---
+Validation @ epoch 19 iter 19000: mIoU 0.6152 (74.3 s)  (best 0.7769)
+[15:25:10] Train (epoch 20/50) [0/1000 (0%)]	Lr: 0.010000	Loss: 0.235925	Accuracy: 92.99	Elapsed: 97.5 min
+[15:25:30] Train (epoch 20/50) [100/1000 (10%)]	Lr: 0.010000	Loss: 0.231887	Accuracy: 86.06	Elapsed: 97.8 min
+[15:25:50] Train (epoch 20/50) [200/1000 (20%)]	Lr: 0.010000	Loss: 0.209905	Accuracy: 92.12	Elapsed: 98.2 min
+[15:26:10] Train (epoch 20/50) [300/1000 (30%)]	Lr: 0.010000	Loss: 0.152942	Accuracy: 90.71	Elapsed: 98.5 min
+[15:26:31] Train (epoch 20/50) [400/1000 (40%)]	Lr: 0.010000	Loss: 0.243817	Accuracy: 90.47	Elapsed: 98.8 min
+[15:26:51] Train (epoch 20/50) [500/1000 (50%)]	Lr: 0.010000	Loss: 0.193026	Accuracy: 91.92	Elapsed: 99.2 min
+[15:27:11] Train (epoch 20/50) [600/1000 (60%)]	Lr: 0.010000	Loss: 0.159359	Accuracy: 95.97	Elapsed: 99.5 min
+[15:27:32] Train (epoch 20/50) [700/1000 (70%)]	Lr: 0.010000	Loss: 0.193372	Accuracy: 94.05	Elapsed: 99.8 min
+[15:27:52] Train (epoch 20/50) [800/1000 (80%)]	Lr: 0.010000	Loss: 0.164626	Accuracy: 93.13	Elapsed: 100.2 min
+[15:28:12] Train (epoch 20/50) [900/1000 (90%)]	Lr: 0.010000	Loss: 0.152577	Accuracy: 96.65	Elapsed: 100.5 min
+Confusion matrix :
+[[2560868 1513075  162388   61690    4680       0]
+ [  76311 2627502   19696   11430    1798       0]
+ [  27643   24984 1008441  218304     180       0]
+ [   2419    2423  104021 1350220      91       0]
+ [  36052   22230    3159     853   83453       0]
+ [  10419   33341      82     451    1046       0]]
+9969250 pixels processed
+Total accuracy : 76.54
+roads: 0.5952
+buildings: 0.9601
+low veg.: 0.7881
+trees: 0.9253
+cars: 0.5726
+clutter: 0.0000
+---
+F1Score :
+roads: 0.7300
+buildings: 0.7550
+low veg.: 0.7825
+trees: 0.8705
+cars: 0.7043
+clutter: 0.0000
+mean F1Score: 0.7685
+---
+Kappa: 0.6765
+[0.57475977 0.60642265 0.64277028 0.77071663 0.54351904 0.        ]
+mean MIoU: 0.6276
+---
+Validation @ epoch 20 iter 20000: mIoU 0.6276 (74.1 s)  (best 0.7769)
+[15:29:46] Train (epoch 21/50) [0/1000 (0%)]	Lr: 0.010000	Loss: 0.204352	Accuracy: 96.32	Elapsed: 102.1 min
+[15:30:06] Train (epoch 21/50) [100/1000 (10%)]	Lr: 0.010000	Loss: 0.199995	Accuracy: 88.19	Elapsed: 102.4 min
+[15:30:27] Train (epoch 21/50) [200/1000 (20%)]	Lr: 0.010000	Loss: 0.164527	Accuracy: 84.61	Elapsed: 102.8 min
+[15:30:47] Train (epoch 21/50) [300/1000 (30%)]	Lr: 0.010000	Loss: 0.184078	Accuracy: 94.97	Elapsed: 103.1 min
+[15:31:07] Train (epoch 21/50) [400/1000 (40%)]	Lr: 0.010000	Loss: 0.253838	Accuracy: 90.53	Elapsed: 103.4 min
+[15:31:28] Train (epoch 21/50) [500/1000 (50%)]	Lr: 0.010000	Loss: 0.194117	Accuracy: 95.86	Elapsed: 103.8 min
+[15:31:48] Train (epoch 21/50) [600/1000 (60%)]	Lr: 0.010000	Loss: 0.334013	Accuracy: 87.44	Elapsed: 104.1 min
+[15:32:08] Train (epoch 21/50) [700/1000 (70%)]	Lr: 0.010000	Loss: 0.234234	Accuracy: 95.17	Elapsed: 104.5 min
+[15:32:29] Train (epoch 21/50) [800/1000 (80%)]	Lr: 0.010000	Loss: 0.168792	Accuracy: 91.02	Elapsed: 104.8 min
+[15:32:49] Train (epoch 21/50) [900/1000 (90%)]	Lr: 0.010000	Loss: 0.184347	Accuracy: 92.43	Elapsed: 105.1 min
+Confusion matrix :
+[[3962975  221310   77270   35495    5651       0]
+ [ 472622 2221840   14927    8038    1039   18271]
+ [  82609   23535  961522  211863      23       0]
+ [  22782    2289   74030 1360027      36      10]
+ [  46660    9177    1573      76   88261       0]
+ [  31995   11765      57      77    1445       0]]
+9969250 pixels processed
+Total accuracy : 86.21
+roads: 0.9210
+buildings: 0.8119
+low veg.: 0.7515
+trees: 0.9321
+cars: 0.6056
+clutter: 0.0000
+---
+F1Score :
+roads: 0.8883
+buildings: 0.8502
+low veg.: 0.7983
+trees: 0.8846
+cars: 0.7288
+clutter: 0.0000
+mean F1Score: 0.8301
+---
+Kappa: 0.8010
+[0.79908855 0.73942705 0.66430567 0.79314676 0.57334303 0.        ]
+mean MIoU: 0.7139
+---
+Validation @ epoch 21 iter 21000: mIoU 0.7139 (74.2 s)  (best 0.7769)
+[15:34:23] Train (epoch 22/50) [0/1000 (0%)]	Lr: 0.010000	Loss: 0.185340	Accuracy: 90.61	Elapsed: 106.7 min
+[15:34:43] Train (epoch 22/50) [100/1000 (10%)]	Lr: 0.010000	Loss: 0.246459	Accuracy: 93.40	Elapsed: 107.0 min
+[15:35:03] Train (epoch 22/50) [200/1000 (20%)]	Lr: 0.010000	Loss: 0.195974	Accuracy: 91.76	Elapsed: 107.4 min
+[15:35:24] Train (epoch 22/50) [300/1000 (30%)]	Lr: 0.010000	Loss: 0.196984	Accuracy: 92.45	Elapsed: 107.7 min
+[15:35:44] Train (epoch 22/50) [400/1000 (40%)]	Lr: 0.010000	Loss: 0.225465	Accuracy: 91.63	Elapsed: 108.1 min
+[15:36:04] Train (epoch 22/50) [500/1000 (50%)]	Lr: 0.010000	Loss: 0.261020	Accuracy: 79.31	Elapsed: 108.4 min
+[15:36:25] Train (epoch 22/50) [600/1000 (60%)]	Lr: 0.010000	Loss: 0.167590	Accuracy: 92.44	Elapsed: 108.7 min
+[15:36:45] Train (epoch 22/50) [700/1000 (70%)]	Lr: 0.010000	Loss: 0.224471	Accuracy: 86.65	Elapsed: 109.1 min
+[15:37:05] Train (epoch 22/50) [800/1000 (80%)]	Lr: 0.010000	Loss: 0.191153	Accuracy: 93.21	Elapsed: 109.4 min
+[15:37:26] Train (epoch 22/50) [900/1000 (90%)]	Lr: 0.010000	Loss: 0.214895	Accuracy: 91.92	Elapsed: 109.7 min
+Confusion matrix :
+[[3798328  322976  123420   32166   24367    1444]
+ [ 355980 2283980   14906    5707   12639   63525]
+ [  33078   35309 1025889  184161    1115       0]
+ [  10464    5854  125507 1316489     860       0]
+ [  29337    5710    1729      40  108931       0]
+ [  25648    7689       0      49   11925      28]]
+9969250 pixels processed
+Total accuracy : 85.60
+roads: 0.8828
+buildings: 0.8346
+low veg.: 0.8018
+trees: 0.9022
+cars: 0.7474
+clutter: 0.0006
+---
+F1Score :
+roads: 0.8879
+buildings: 0.8462
+low veg.: 0.7980
+trees: 0.8783
+cars: 0.7129
+clutter: 0.0005
+mean F1Score: 0.8247
+---
+Kappa: 0.7952
+[7.98436394e-01 7.33390597e-01 6.63956834e-01 7.83019895e-01
+ 5.53924934e-01 2.53834717e-04]
+mean MIoU: 0.7065
+---
+Validation @ epoch 22 iter 22000: mIoU 0.7065 (74.4 s)  (best 0.7769)
+[15:39:00] Train (epoch 23/50) [0/1000 (0%)]	Lr: 0.010000	Loss: 0.267440	Accuracy: 68.50	Elapsed: 111.3 min
+[15:39:20] Train (epoch 23/50) [100/1000 (10%)]	Lr: 0.010000	Loss: 0.249981	Accuracy: 88.89	Elapsed: 111.7 min
+[15:39:41] Train (epoch 23/50) [200/1000 (20%)]	Lr: 0.010000	Loss: 0.198870	Accuracy: 89.27	Elapsed: 112.0 min
+[15:40:01] Train (epoch 23/50) [300/1000 (30%)]	Lr: 0.010000	Loss: 0.189848	Accuracy: 88.50	Elapsed: 112.3 min
+[15:40:21] Train (epoch 23/50) [400/1000 (40%)]	Lr: 0.010000	Loss: 0.141631	Accuracy: 93.84	Elapsed: 112.7 min
+[15:40:41] Train (epoch 23/50) [500/1000 (50%)]	Lr: 0.010000	Loss: 0.303874	Accuracy: 81.59	Elapsed: 113.0 min
+[15:41:02] Train (epoch 23/50) [600/1000 (60%)]	Lr: 0.010000	Loss: 0.173834	Accuracy: 95.74	Elapsed: 113.3 min
+[15:41:22] Train (epoch 23/50) [700/1000 (70%)]	Lr: 0.010000	Loss: 0.212884	Accuracy: 90.66	Elapsed: 113.7 min
+[15:41:43] Train (epoch 23/50) [800/1000 (80%)]	Lr: 0.010000	Loss: 0.205715	Accuracy: 91.32	Elapsed: 114.0 min
+[15:42:03] Train (epoch 23/50) [900/1000 (90%)]	Lr: 0.010000	Loss: 0.231524	Accuracy: 91.67	Elapsed: 114.4 min
+Confusion matrix :
+[[4111203   62013   86612   34975    7898       0]
+ [ 770339 1942961   13242    7663    1362    1170]
+ [  66227   28661  953828  230767      69       0]
+ [  15275    3207   67913 1372779       0       0]
+ [  49094    1349     704     410   94190       0]
+ [  34901   10000       0      90     348       0]]
+9969250 pixels processed
+Total accuracy : 85.01
+roads: 0.9555
+buildings: 0.7100
+low veg.: 0.7454
+trees: 0.9408
+cars: 0.6463
+clutter: 0.0000
+---
+F1Score :
+roads: 0.8794
+buildings: 0.8121
+low veg.: 0.7942
+trees: 0.8840
+cars: 0.7547
+clutter: 0.0000
+mean F1Score: 0.8249
+---
+Kappa: 0.7816
+[0.78479984 0.68366769 0.65871053 0.79210411 0.60601966 0.        ]
+mean MIoU: 0.7051
+---
+Validation @ epoch 23 iter 23000: mIoU 0.7051 (74.4 s)  (best 0.7769)
+[15:43:37] Train (epoch 24/50) [0/1000 (0%)]	Lr: 0.010000	Loss: 0.207915	Accuracy: 91.86	Elapsed: 115.9 min
+[15:43:58] Train (epoch 24/50) [100/1000 (10%)]	Lr: 0.010000	Loss: 0.353363	Accuracy: 73.83	Elapsed: 116.3 min
+[15:44:18] Train (epoch 24/50) [200/1000 (20%)]	Lr: 0.010000	Loss: 0.190380	Accuracy: 96.41	Elapsed: 116.6 min
+[15:44:38] Train (epoch 24/50) [300/1000 (30%)]	Lr: 0.010000	Loss: 0.190816	Accuracy: 95.58	Elapsed: 117.0 min
+[15:44:58] Train (epoch 24/50) [400/1000 (40%)]	Lr: 0.010000	Loss: 0.209191	Accuracy: 94.75	Elapsed: 117.3 min
+[15:45:18] Train (epoch 24/50) [500/1000 (50%)]	Lr: 0.010000	Loss: 0.204355	Accuracy: 94.42	Elapsed: 117.6 min
+[15:45:39] Train (epoch 24/50) [600/1000 (60%)]	Lr: 0.010000	Loss: 0.210995	Accuracy: 95.53	Elapsed: 118.0 min
+[15:45:59] Train (epoch 24/50) [700/1000 (70%)]	Lr: 0.010000	Loss: 0.257289	Accuracy: 88.79	Elapsed: 118.3 min
+[15:46:20] Train (epoch 24/50) [800/1000 (80%)]	Lr: 0.010000	Loss: 0.203711	Accuracy: 97.44	Elapsed: 118.6 min
+[15:46:40] Train (epoch 24/50) [900/1000 (90%)]	Lr: 0.010000	Loss: 0.183390	Accuracy: 97.39	Elapsed: 119.0 min
+Confusion matrix :
+[[3989371  167394  109841   30489    5606       0]
+ [ 566092 2130577   29884    6959    3225       0]
+ [  67204   15737 1001717  194512     382       0]
+ [  19525    1713  118460 1319431      45       0]
+ [  49112    5931    2393     331   87980       0]
+ [  26644   15301       0      45    3349       0]]
+9969250 pixels processed
+Total accuracy : 85.55
+roads: 0.9272
+buildings: 0.7785
+low veg.: 0.7829
+trees: 0.9042
+cars: 0.6036
+clutter: 0.0000
+---
+F1Score :
+roads: 0.8845
+buildings: 0.8399
+low veg.: 0.7882
+trees: 0.8764
+cars: 0.7143
+clutter: 0.0000
+mean F1Score: 0.8207
+---
+Kappa: 0.7913
+[0.79291405 0.72399334 0.65041068 0.78003145 0.55559064 0.        ]
+mean MIoU: 0.7006
+---
+Validation @ epoch 24 iter 24000: mIoU 0.7006 (74.0 s)  (best 0.7769)
+[15:48:14] Train (epoch 25/50) [0/1000 (0%)]	Lr: 0.010000	Loss: 0.213956	Accuracy: 84.24	Elapsed: 120.6 min
+[15:48:35] Train (epoch 25/50) [100/1000 (10%)]	Lr: 0.010000	Loss: 0.189136	Accuracy: 93.59	Elapsed: 120.9 min
+[15:48:55] Train (epoch 25/50) [200/1000 (20%)]	Lr: 0.010000	Loss: 0.181818	Accuracy: 90.82	Elapsed: 121.2 min
+[15:49:15] Train (epoch 25/50) [300/1000 (30%)]	Lr: 0.010000	Loss: 0.183269	Accuracy: 95.83	Elapsed: 121.6 min
+[15:49:35] Train (epoch 25/50) [400/1000 (40%)]	Lr: 0.010000	Loss: 0.178740	Accuracy: 94.07	Elapsed: 121.9 min
+[15:49:55] Train (epoch 25/50) [500/1000 (50%)]	Lr: 0.010000	Loss: 0.234219	Accuracy: 88.31	Elapsed: 122.2 min
+[15:50:16] Train (epoch 25/50) [600/1000 (60%)]	Lr: 0.010000	Loss: 0.152539	Accuracy: 95.53	Elapsed: 122.6 min
+[15:50:36] Train (epoch 25/50) [700/1000 (70%)]	Lr: 0.010000	Loss: 0.192949	Accuracy: 93.69	Elapsed: 122.9 min
+[15:50:57] Train (epoch 25/50) [800/1000 (80%)]	Lr: 0.010000	Loss: 0.200556	Accuracy: 90.20	Elapsed: 123.3 min
+[15:51:17] Train (epoch 25/50) [900/1000 (90%)]	Lr: 0.010000	Loss: 0.199150	Accuracy: 81.22	Elapsed: 123.6 min
+Confusion matrix :
+[[4004770  168646   79572   39368   10345       0]
+ [ 699383 2001357   18364    7823    5588    4222]
+ [  86815   19071  981424  190984    1258       0]
+ [  13830    1392  110919 1332945      88       0]
+ [  43712    5180    1648     120   95087       0]
+ [  25581   15741      21     157    3839       0]]
+9969250 pixels processed
+Total accuracy : 84.42
+roads: 0.9308
+buildings: 0.7313
+low veg.: 0.7670
+trees: 0.9135
+cars: 0.6524
+clutter: 0.0000
+---
+F1Score :
+roads: 0.8728
+buildings: 0.8089
+low veg.: 0.7942
+trees: 0.8797
+cars: 0.7260
+clutter: 0.0000
+mean F1Score: 0.8163
+---
+Kappa: 0.7740
+[0.77431419 0.67917043 0.65864023 0.78518178 0.56984389 0.        ]
+mean MIoU: 0.6934
+---
+Validation @ epoch 25 iter 25000: mIoU 0.6934 (73.9 s)  (best 0.7769)
+[15:52:51] Train (epoch 26/50) [0/1000 (0%)]	Lr: 0.001000	Loss: 0.247240	Accuracy: 94.11	Elapsed: 125.2 min
+[15:53:11] Train (epoch 26/50) [100/1000 (10%)]	Lr: 0.001000	Loss: 0.179383	Accuracy: 95.61	Elapsed: 125.5 min
+[15:53:32] Train (epoch 26/50) [200/1000 (20%)]	Lr: 0.001000	Loss: 0.176784	Accuracy: 91.60	Elapsed: 125.8 min
+[15:53:52] Train (epoch 26/50) [300/1000 (30%)]	Lr: 0.001000	Loss: 0.153365	Accuracy: 96.11	Elapsed: 126.2 min
+[15:54:12] Train (epoch 26/50) [400/1000 (40%)]	Lr: 0.001000	Loss: 0.147689	Accuracy: 91.18	Elapsed: 126.5 min
+[15:54:32] Train (epoch 26/50) [500/1000 (50%)]	Lr: 0.001000	Loss: 0.138806	Accuracy: 98.61	Elapsed: 126.9 min
+[15:54:53] Train (epoch 26/50) [600/1000 (60%)]	Lr: 0.001000	Loss: 0.145866	Accuracy: 97.29	Elapsed: 127.2 min
+[15:55:13] Train (epoch 26/50) [700/1000 (70%)]	Lr: 0.001000	Loss: 0.169620	Accuracy: 94.27	Elapsed: 127.5 min
+[15:55:33] Train (epoch 26/50) [800/1000 (80%)]	Lr: 0.001000	Loss: 0.138846	Accuracy: 93.41	Elapsed: 127.9 min
+[15:55:54] Train (epoch 26/50) [900/1000 (90%)]	Lr: 0.001000	Loss: 0.132563	Accuracy: 91.94	Elapsed: 128.2 min
+Confusion matrix :
+[[3972988  182116  103821   35446    8330       0]
+ [ 613170 2060424   18371    6878    4156   33738]
+ [  54468   23593 1018476  182692     323       0]
+ [  12841    2136  104331 1339711     155       0]
+ [  41017    5086    1779     108   97757       0]
+ [  26784   15161      15      73    3306       0]]
+9969250 pixels processed
+Total accuracy : 85.16
+roads: 0.9234
+buildings: 0.7529
+low veg.: 0.7960
+trees: 0.9181
+cars: 0.6707
+clutter: 0.0000
+---
+F1Score :
+roads: 0.8805
+buildings: 0.8200
+low veg.: 0.8063
+trees: 0.8860
+cars: 0.7526
+clutter: 0.0000
+mean F1Score: 0.8291
+---
+Kappa: 0.7859
+[0.7865775  0.69495543 0.67544064 0.79537762 0.60337495 0.        ]
+mean MIoU: 0.7111
+---
+Validation @ epoch 26 iter 26000: mIoU 0.7111 (73.9 s)  (best 0.7769)
+[15:57:28] Train (epoch 27/50) [0/1000 (0%)]	Lr: 0.001000	Loss: 0.133179	Accuracy: 97.44	Elapsed: 129.8 min
+[15:57:48] Train (epoch 27/50) [100/1000 (10%)]	Lr: 0.001000	Loss: 0.176416	Accuracy: 92.36	Elapsed: 130.1 min
+[15:58:09] Train (epoch 27/50) [200/1000 (20%)]	Lr: 0.001000	Loss: 0.158731	Accuracy: 92.94	Elapsed: 130.5 min
+[15:58:29] Train (epoch 27/50) [300/1000 (30%)]	Lr: 0.001000	Loss: 0.124690	Accuracy: 94.19	Elapsed: 130.8 min
+[15:58:50] Train (epoch 27/50) [400/1000 (40%)]	Lr: 0.001000	Loss: 0.124557	Accuracy: 95.64	Elapsed: 131.1 min
+[15:59:08] Train (epoch 27/50) [500/1000 (50%)]	Lr: 0.001000	Loss: 0.152059	Accuracy: 96.30	Elapsed: 131.5 min
+[15:59:24] Train (epoch 27/50) [600/1000 (60%)]	Lr: 0.001000	Loss: 0.153488	Accuracy: 96.79	Elapsed: 131.7 min
+[15:59:44] Train (epoch 27/50) [700/1000 (70%)]	Lr: 0.001000	Loss: 0.162288	Accuracy: 93.52	Elapsed: 132.0 min
+[16:00:03] Train (epoch 27/50) [800/1000 (80%)]	Lr: 0.001000	Loss: 0.167055	Accuracy: 90.02	Elapsed: 132.4 min
+[16:00:23] Train (epoch 27/50) [900/1000 (90%)]	Lr: 0.001000	Loss: 0.158716	Accuracy: 93.27	Elapsed: 132.7 min
+Confusion matrix :
+[[3985262  165658  107739   37158    6884       0]
+ [ 594581 2073392   20871    7071    2873   37949]
+ [  51329   19863 1023239  184844     277       0]
+ [  13508    2041   91501 1352087      37       0]
+ [  42867    5926    1560     107   95287       0]
+ [  31392   12479      12      82    1374       0]]
+9969250 pixels processed
+Total accuracy : 85.56
+roads: 0.9262
+buildings: 0.7576
+low veg.: 0.7997
+trees: 0.9266
+cars: 0.6538
+clutter: 0.0000
+---
+F1Score :
+roads: 0.8835
+buildings: 0.8267
+low veg.: 0.8107
+trees: 0.8894
+cars: 0.7548
+clutter: 0.0000
+mean F1Score: 0.8330
+---
+Kappa: 0.7917
+[0.79129525 0.70458735 0.68159815 0.80079257 0.60618225 0.        ]
+mean MIoU: 0.7169
+---
+Validation @ epoch 27 iter 27000: mIoU 0.7169 (35.1 s)  (best 0.7769)
+[16:01:11] Train (epoch 28/50) [0/1000 (0%)]	Lr: 0.001000	Loss: 0.129770	Accuracy: 96.43	Elapsed: 133.5 min
+[16:01:20] Train (epoch 28/50) [100/1000 (10%)]	Lr: 0.001000	Loss: 0.142598	Accuracy: 97.02	Elapsed: 133.7 min
+[16:01:30] Train (epoch 28/50) [200/1000 (20%)]	Lr: 0.001000	Loss: 0.135552	Accuracy: 93.52	Elapsed: 133.8 min
+[16:01:39] Train (epoch 28/50) [300/1000 (30%)]	Lr: 0.001000	Loss: 0.173331	Accuracy: 91.70	Elapsed: 134.0 min
+[16:01:49] Train (epoch 28/50) [400/1000 (40%)]	Lr: 0.001000	Loss: 0.118487	Accuracy: 95.81	Elapsed: 134.1 min
+[16:01:58] Train (epoch 28/50) [500/1000 (50%)]	Lr: 0.001000	Loss: 0.143643	Accuracy: 92.21	Elapsed: 134.3 min
+[16:02:08] Train (epoch 28/50) [600/1000 (60%)]	Lr: 0.001000	Loss: 0.151218	Accuracy: 92.90	Elapsed: 134.4 min
+[16:02:17] Train (epoch 28/50) [700/1000 (70%)]	Lr: 0.001000	Loss: 0.176545	Accuracy: 95.19	Elapsed: 134.6 min
+[16:02:27] Train (epoch 28/50) [800/1000 (80%)]	Lr: 0.001000	Loss: 0.131767	Accuracy: 95.06	Elapsed: 134.8 min
+[16:02:36] Train (epoch 28/50) [900/1000 (90%)]	Lr: 0.001000	Loss: 0.180977	Accuracy: 94.87	Elapsed: 134.9 min
+Confusion matrix :
+[[4000998  153835  104252   36656    6960       0]
+ [ 628595 2053582   20282    7102    3498   23678]
+ [  56352   19099 1027045  176797     259       0]
+ [  15184    1973  100575 1341361      81       0]
+ [  44666    4684    1249     112   95036       0]
+ [  30955   13379       0     124     881       0]]
+9969250 pixels processed
+Total accuracy : 85.44
+roads: 0.9299
+buildings: 0.7504
+low veg.: 0.8027
+trees: 0.9193
+cars: 0.6521
+clutter: 0.0000
+---
+F1Score :
+roads: 0.8813
+buildings: 0.8242
+low veg.: 0.8109
+trees: 0.8879
+cars: 0.7529
+clutter: 0.0000
+mean F1Score: 0.8315
+---
+Kappa: 0.7897
+[0.78783795 0.70095132 0.68200955 0.7984458  0.60368681 0.        ]
+mean MIoU: 0.7146
+---
+Validation @ epoch 28 iter 28000: mIoU 0.7146 (34.9 s)  (best 0.7769)
+[16:03:21] Train (epoch 29/50) [0/1000 (0%)]	Lr: 0.001000	Loss: 0.110741	Accuracy: 93.88	Elapsed: 135.7 min
+[16:03:30] Train (epoch 29/50) [100/1000 (10%)]	Lr: 0.001000	Loss: 0.136133	Accuracy: 98.70	Elapsed: 135.8 min
+[16:03:40] Train (epoch 29/50) [200/1000 (20%)]	Lr: 0.001000	Loss: 0.143170	Accuracy: 92.87	Elapsed: 136.0 min
+[16:03:49] Train (epoch 29/50) [300/1000 (30%)]	Lr: 0.001000	Loss: 0.147877	Accuracy: 92.99	Elapsed: 136.1 min
+[16:03:59] Train (epoch 29/50) [400/1000 (40%)]	Lr: 0.001000	Loss: 0.137851	Accuracy: 93.40	Elapsed: 136.3 min
+[16:04:08] Train (epoch 29/50) [500/1000 (50%)]	Lr: 0.001000	Loss: 0.149824	Accuracy: 91.91	Elapsed: 136.5 min
+[16:04:18] Train (epoch 29/50) [600/1000 (60%)]	Lr: 0.001000	Loss: 0.144129	Accuracy: 98.83	Elapsed: 136.6 min
+[16:04:27] Train (epoch 29/50) [700/1000 (70%)]	Lr: 0.001000	Loss: 0.135173	Accuracy: 94.32	Elapsed: 136.8 min
+[16:04:37] Train (epoch 29/50) [800/1000 (80%)]	Lr: 0.001000	Loss: 0.155698	Accuracy: 93.37	Elapsed: 136.9 min
+[16:04:47] Train (epoch 29/50) [900/1000 (90%)]	Lr: 0.001000	Loss: 0.158225	Accuracy: 92.56	Elapsed: 137.1 min
+Confusion matrix :
+[[3957103  196563  107167   33705    8163       0]
+ [ 560719 2097754   20748    6675    3484   47357]
+ [  55911   20590 1018291  184510     250       0]
+ [  14451    2347  100638 1341629     109       0]
+ [  43008    5118    1366      96   96159       0]
+ [  30021   14210      25      81    1002       0]]
+9969250 pixels processed
+Total accuracy : 85.37
+roads: 0.9197
+buildings: 0.7665
+low veg.: 0.7958
+trees: 0.9194
+cars: 0.6598
+clutter: 0.0000
+---
+F1Score :
+roads: 0.8829
+buildings: 0.8270
+low veg.: 0.8057
+trees: 0.8868
+cars: 0.7544
+clutter: 0.0000
+mean F1Score: 0.8314
+---
+Kappa: 0.7894
+[0.79034399 0.70499351 0.67459006 0.79657781 0.60570691 0.        ]
+mean MIoU: 0.7144
+---
+Validation @ epoch 29 iter 29000: mIoU 0.7144 (35.0 s)  (best 0.7769)
+[16:05:31] Train (epoch 30/50) [0/1000 (0%)]	Lr: 0.001000	Loss: 0.108503	Accuracy: 97.06	Elapsed: 137.8 min
+[16:05:41] Train (epoch 30/50) [100/1000 (10%)]	Lr: 0.001000	Loss: 0.124666	Accuracy: 95.00	Elapsed: 138.0 min
+[16:05:50] Train (epoch 30/50) [200/1000 (20%)]	Lr: 0.001000	Loss: 0.123039	Accuracy: 96.50	Elapsed: 138.2 min
+[16:06:00] Train (epoch 30/50) [300/1000 (30%)]	Lr: 0.001000	Loss: 0.140304	Accuracy: 96.99	Elapsed: 138.3 min
+[16:06:09] Train (epoch 30/50) [400/1000 (40%)]	Lr: 0.001000	Loss: 0.139634	Accuracy: 95.11	Elapsed: 138.5 min
+[16:06:19] Train (epoch 30/50) [500/1000 (50%)]	Lr: 0.001000	Loss: 0.127796	Accuracy: 95.87	Elapsed: 138.6 min
+[16:06:28] Train (epoch 30/50) [600/1000 (60%)]	Lr: 0.001000	Loss: 0.179797	Accuracy: 97.28	Elapsed: 138.8 min
+[16:06:38] Train (epoch 30/50) [700/1000 (70%)]	Lr: 0.001000	Loss: 0.147449	Accuracy: 94.69	Elapsed: 138.9 min
+[16:06:47] Train (epoch 30/50) [800/1000 (80%)]	Lr: 0.001000	Loss: 0.173289	Accuracy: 94.51	Elapsed: 139.1 min
+[16:06:57] Train (epoch 30/50) [900/1000 (90%)]	Lr: 0.001000	Loss: 0.133662	Accuracy: 97.63	Elapsed: 139.3 min
+Confusion matrix :
+[[3962519  193204   99295   38453    9230       0]
+ [ 596374 2095205   18497    7572    2458   16631]
+ [  54575   21535 1002473  200641     328       0]
+ [  12865    2280   89083 1354776     170       0]
+ [  39369    6459    1346     117   98456       0]
+ [  29103   14324       0     140    1772       0]]
+9969250 pixels processed
+Total accuracy : 85.40
+roads: 0.9209
+buildings: 0.7656
+low veg.: 0.7835
+trees: 0.9285
+cars: 0.6755
+clutter: 0.0000
+---
+F1Score :
+roads: 0.8808
+buildings: 0.8266
+low veg.: 0.8051
+trees: 0.8852
+cars: 0.7627
+clutter: 0.0000
+mean F1Score: 0.8321
+---
+Kappa: 0.7893
+[0.78699687 0.70437974 0.67380777 0.79407912 0.61648665 0.        ]
+mean MIoU: 0.7152
+---
+Validation @ epoch 30 iter 30000: mIoU 0.7152 (35.0 s)  (best 0.7769)
+[16:07:41] Train (epoch 31/50) [0/1000 (0%)]	Lr: 0.001000	Loss: 0.123535	Accuracy: 94.26	Elapsed: 140.0 min
+[16:07:51] Train (epoch 31/50) [100/1000 (10%)]	Lr: 0.001000	Loss: 0.120052	Accuracy: 96.03	Elapsed: 140.2 min
+[16:08:00] Train (epoch 31/50) [200/1000 (20%)]	Lr: 0.001000	Loss: 0.110964	Accuracy: 96.83	Elapsed: 140.3 min
+[16:08:10] Train (epoch 31/50) [300/1000 (30%)]	Lr: 0.001000	Loss: 0.156395	Accuracy: 91.37	Elapsed: 140.5 min
+[16:08:19] Train (epoch 31/50) [400/1000 (40%)]	Lr: 0.001000	Loss: 0.133654	Accuracy: 96.65	Elapsed: 140.6 min
+[16:08:30] Train (epoch 31/50) [500/1000 (50%)]	Lr: 0.001000	Loss: 0.116550	Accuracy: 96.58	Elapsed: 140.8 min
+[16:08:39] Train (epoch 31/50) [600/1000 (60%)]	Lr: 0.001000	Loss: 0.120448	Accuracy: 95.49	Elapsed: 141.0 min
+[16:08:49] Train (epoch 31/50) [700/1000 (70%)]	Lr: 0.001000	Loss: 0.143210	Accuracy: 93.10	Elapsed: 141.1 min
+[16:08:58] Train (epoch 31/50) [800/1000 (80%)]	Lr: 0.001000	Loss: 0.142169	Accuracy: 94.46	Elapsed: 141.3 min
+[16:09:08] Train (epoch 31/50) [900/1000 (90%)]	Lr: 0.001000	Loss: 0.123162	Accuracy: 94.72	Elapsed: 141.4 min
+Confusion matrix :
+[[3970576  182677  102853   35598   10997       0]
+ [ 585605 2060582   20959    6975    3587   59029]
+ [  56461   18462 1028942  175271     416       0]
+ [  13985    2273  101473 1341257     186       0]
+ [  36994    5191    1576      89  101897       0]
+ [  30318   12842       0     131    2048       0]]
+9969250 pixels processed
+Total accuracy : 85.29
+roads: 0.9228
+buildings: 0.7529
+low veg.: 0.8041
+trees: 0.9192
+cars: 0.6991
+clutter: 0.0000
+---
+F1Score :
+roads: 0.8827
+buildings: 0.8212
+low veg.: 0.8117
+trees: 0.8887
+cars: 0.7694
+clutter: 0.0000
+mean F1Score: 0.8347
+---
+Kappa: 0.7883
+[0.7899971  0.69657039 0.6830411  0.79968198 0.62520785 0.        ]
+mean MIoU: 0.7189
+---
+Validation @ epoch 31 iter 31000: mIoU 0.7189 (35.1 s)  (best 0.7769)
+[16:09:52] Train (epoch 32/50) [0/1000 (0%)]	Lr: 0.001000	Loss: 0.108550	Accuracy: 93.58	Elapsed: 142.2 min
+[16:10:02] Train (epoch 32/50) [100/1000 (10%)]	Lr: 0.001000	Loss: 0.134729	Accuracy: 90.24	Elapsed: 142.4 min
+[16:10:11] Train (epoch 32/50) [200/1000 (20%)]	Lr: 0.001000	Loss: 0.136478	Accuracy: 95.14	Elapsed: 142.5 min
+[16:10:21] Train (epoch 32/50) [300/1000 (30%)]	Lr: 0.001000	Loss: 0.129032	Accuracy: 95.12	Elapsed: 142.7 min
+[16:10:31] Train (epoch 32/50) [400/1000 (40%)]	Lr: 0.001000	Loss: 0.163324	Accuracy: 96.10	Elapsed: 142.8 min
+[16:10:40] Train (epoch 32/50) [500/1000 (50%)]	Lr: 0.001000	Loss: 0.113965	Accuracy: 96.91	Elapsed: 143.0 min
+[16:10:50] Train (epoch 32/50) [600/1000 (60%)]	Lr: 0.001000	Loss: 0.131752	Accuracy: 94.84	Elapsed: 143.1 min
+[16:10:59] Train (epoch 32/50) [700/1000 (70%)]	Lr: 0.001000	Loss: 0.127512	Accuracy: 94.42	Elapsed: 143.3 min
+[16:11:09] Train (epoch 32/50) [800/1000 (80%)]	Lr: 0.001000	Loss: 0.121995	Accuracy: 94.62	Elapsed: 143.5 min
+[16:11:18] Train (epoch 32/50) [900/1000 (90%)]	Lr: 0.001000	Loss: 0.116281	Accuracy: 92.43	Elapsed: 143.6 min
+Confusion matrix :
+[[3970561  181486  108291   31787   10576       0]
+ [ 580247 2081140   22205    6825    4636   41684]
+ [  55215   18828 1030855  174290     364       0]
+ [  15356    2108  105114 1336385     211       0]
+ [  38690    4536    1947     121  100453       0]
+ [  28463   14659       0      96    2121       0]]
+9969250 pixels processed
+Total accuracy : 85.46
+roads: 0.9228
+buildings: 0.7604
+low veg.: 0.8056
+trees: 0.9159
+cars: 0.6892
+clutter: 0.0000
+---
+F1Score :
+roads: 0.8832
+buildings: 0.8259
+low veg.: 0.8092
+trees: 0.8884
+cars: 0.7607
+clutter: 0.0000
+mean F1Score: 0.8335
+---
+Kappa: 0.7905
+[0.79084254 0.70347903 0.67948644 0.79913329 0.61380954 0.        ]
+mean MIoU: 0.7174
+---
+Validation @ epoch 32 iter 32000: mIoU 0.7174 (35.1 s)  (best 0.7769)
+[16:12:03] Train (epoch 33/50) [0/1000 (0%)]	Lr: 0.001000	Loss: 0.119100	Accuracy: 94.38	Elapsed: 144.4 min
+[16:12:12] Train (epoch 33/50) [100/1000 (10%)]	Lr: 0.001000	Loss: 0.128361	Accuracy: 96.58	Elapsed: 144.5 min
+[16:12:22] Train (epoch 33/50) [200/1000 (20%)]	Lr: 0.001000	Loss: 0.134386	Accuracy: 95.20	Elapsed: 144.7 min
+[16:12:31] Train (epoch 33/50) [300/1000 (30%)]	Lr: 0.001000	Loss: 0.131176	Accuracy: 94.16	Elapsed: 144.8 min
+[16:12:41] Train (epoch 33/50) [400/1000 (40%)]	Lr: 0.001000	Loss: 0.119093	Accuracy: 95.25	Elapsed: 145.0 min
+[16:12:50] Train (epoch 33/50) [500/1000 (50%)]	Lr: 0.001000	Loss: 0.126673	Accuracy: 95.00	Elapsed: 145.2 min
+[16:13:00] Train (epoch 33/50) [600/1000 (60%)]	Lr: 0.001000	Loss: 0.122771	Accuracy: 97.17	Elapsed: 145.3 min
+[16:13:09] Train (epoch 33/50) [700/1000 (70%)]	Lr: 0.001000	Loss: 0.119129	Accuracy: 94.19	Elapsed: 145.5 min
+[16:13:19] Train (epoch 33/50) [800/1000 (80%)]	Lr: 0.001000	Loss: 0.155691	Accuracy: 94.62	Elapsed: 145.6 min
+[16:13:28] Train (epoch 33/50) [900/1000 (90%)]	Lr: 0.001000	Loss: 0.148577	Accuracy: 89.09	Elapsed: 145.8 min
+Confusion matrix :
+[[3968776  180139  110762   35456    7568       0]
+ [ 592635 2072825   21308    7378    2929   39662]
+ [  55630   19531 1036950  167165     276       0]
+ [  13125    1985  110130 1333792     142       0]
+ [  46251    4951    1523     114   92908       0]
+ [  29092   15489       0     136     572      50]]
+9969250 pixels processed
+Total accuracy : 85.32
+roads: 0.9224
+buildings: 0.7574
+low veg.: 0.8104
+trees: 0.9141
+cars: 0.6375
+clutter: 0.0011
+---
+F1Score :
+roads: 0.8811
+buildings: 0.8239
+low veg.: 0.8100
+trees: 0.8882
+cars: 0.7428
+clutter: 0.0012
+mean F1Score: 0.8292
+---
+Kappa: 0.7883
+[7.87543998e-01 7.00555151e-01 6.80737227e-01 7.98953890e-01
+ 5.90890011e-01 5.88228374e-04]
+mean MIoU: 0.7117
+---
+Validation @ epoch 33 iter 33000: mIoU 0.7117 (35.1 s)  (best 0.7769)
+[16:14:13] Train (epoch 34/50) [0/1000 (0%)]	Lr: 0.001000	Loss: 0.135579	Accuracy: 95.99	Elapsed: 146.5 min
+[16:14:23] Train (epoch 34/50) [100/1000 (10%)]	Lr: 0.001000	Loss: 0.114901	Accuracy: 98.44	Elapsed: 146.7 min
+[16:14:32] Train (epoch 34/50) [200/1000 (20%)]	Lr: 0.001000	Loss: 0.122199	Accuracy: 94.79	Elapsed: 146.9 min
+[16:14:42] Train (epoch 34/50) [300/1000 (30%)]	Lr: 0.001000	Loss: 0.121972	Accuracy: 94.43	Elapsed: 147.0 min
+[16:14:51] Train (epoch 34/50) [400/1000 (40%)]	Lr: 0.001000	Loss: 0.121179	Accuracy: 96.09	Elapsed: 147.2 min
+[16:15:01] Train (epoch 34/50) [500/1000 (50%)]	Lr: 0.001000	Loss: 0.127082	Accuracy: 92.98	Elapsed: 147.3 min
+[16:15:10] Train (epoch 34/50) [600/1000 (60%)]	Lr: 0.001000	Loss: 0.134597	Accuracy: 97.55	Elapsed: 147.5 min
+[16:15:20] Train (epoch 34/50) [700/1000 (70%)]	Lr: 0.001000	Loss: 0.142472	Accuracy: 92.48	Elapsed: 147.6 min
+[16:15:29] Train (epoch 34/50) [800/1000 (80%)]	Lr: 0.001000	Loss: 0.134024	Accuracy: 94.49	Elapsed: 147.8 min
+[16:15:39] Train (epoch 34/50) [900/1000 (90%)]	Lr: 0.001000	Loss: 0.119659	Accuracy: 96.19	Elapsed: 148.0 min
+Confusion matrix :
+[[3972416  178227  110152   31696   10210       0]
+ [ 560734 2084980   21759    6407    3685   59172]
+ [  54835   22426 1036963  164936     392       0]
+ [  13812    2328  111831 1330955     248       0]
+ [  40975    4582    1712      86   98392       0]
+ [  28926   14683       0     101    1629       0]]
+9969250 pixels processed
+Total accuracy : 85.50
+roads: 0.9232
+buildings: 0.7618
+low veg.: 0.8104
+trees: 0.9121
+cars: 0.6751
+clutter: 0.0000
+---
+F1Score :
+roads: 0.8853
+buildings: 0.8267
+low veg.: 0.8095
+trees: 0.8893
+cars: 0.7560
+clutter: 0.0000
+mean F1Score: 0.8334
+---
+Kappa: 0.7914
+[0.79416823 0.70462723 0.67997306 0.80062259 0.60769188 0.        ]
+mean MIoU: 0.7174
+---
+Validation @ epoch 34 iter 34000: mIoU 0.7174 (35.1 s)  (best 0.7769)
+[16:16:23] Train (epoch 35/50) [0/1000 (0%)]	Lr: 0.001000	Loss: 0.166772	Accuracy: 90.51	Elapsed: 148.7 min
+[16:16:33] Train (epoch 35/50) [100/1000 (10%)]	Lr: 0.001000	Loss: 0.149455	Accuracy: 96.88	Elapsed: 148.9 min
+[16:16:42] Train (epoch 35/50) [200/1000 (20%)]	Lr: 0.001000	Loss: 0.115613	Accuracy: 96.09	Elapsed: 149.0 min
+[16:16:52] Train (epoch 35/50) [300/1000 (30%)]	Lr: 0.001000	Loss: 0.170177	Accuracy: 93.08	Elapsed: 149.2 min
+[16:17:01] Train (epoch 35/50) [400/1000 (40%)]	Lr: 0.001000	Loss: 0.107716	Accuracy: 96.71	Elapsed: 149.3 min
+[16:17:11] Train (epoch 35/50) [500/1000 (50%)]	Lr: 0.001000	Loss: 0.141118	Accuracy: 93.50	Elapsed: 149.5 min
+[16:17:20] Train (epoch 35/50) [600/1000 (60%)]	Lr: 0.001000	Loss: 0.099528	Accuracy: 94.75	Elapsed: 149.7 min
+[16:17:30] Train (epoch 35/50) [700/1000 (70%)]	Lr: 0.001000	Loss: 0.128417	Accuracy: 96.77	Elapsed: 149.8 min
+[16:17:39] Train (epoch 35/50) [800/1000 (80%)]	Lr: 0.001000	Loss: 0.131860	Accuracy: 93.11	Elapsed: 150.0 min
+[16:17:49] Train (epoch 35/50) [900/1000 (90%)]	Lr: 0.001000	Loss: 0.140068	Accuracy: 93.27	Elapsed: 150.1 min
+Confusion matrix :
+[[3906695  239017  112390   36367    8232       0]
+ [ 507615 2159764   21093    6879    2788   38598]
+ [  56899   19837 1020405  182237     174       0]
+ [  13844    2425   99609 1343212      84       0]
+ [  44681    4439    2172     217   94238       0]
+ [  31084   12227       3      62    1784     179]]
+9969250 pixels processed
+Total accuracy : 85.51
+roads: 0.9080
+buildings: 0.7892
+low veg.: 0.7975
+trees: 0.9205
+cars: 0.6466
+clutter: 0.0039
+---
+F1Score :
+roads: 0.8815
+buildings: 0.8348
+low veg.: 0.8050
+trees: 0.8872
+cars: 0.7448
+clutter: 0.0043
+mean F1Score: 0.8307
+---
+Kappa: 0.7918
+[0.78814479 0.7164152  0.67361513 0.79718874 0.59340466 0.00213255]
+mean MIoU: 0.7138
+---
+Validation @ epoch 35 iter 35000: mIoU 0.7138 (35.1 s)  (best 0.7769)
+[16:18:33] Train (epoch 36/50) [0/1000 (0%)]	Lr: 0.000100	Loss: 0.150175	Accuracy: 95.15	Elapsed: 150.9 min
+[16:18:43] Train (epoch 36/50) [100/1000 (10%)]	Lr: 0.000100	Loss: 0.119704	Accuracy: 94.56	Elapsed: 151.0 min
+[16:18:53] Train (epoch 36/50) [200/1000 (20%)]	Lr: 0.000100	Loss: 0.138697	Accuracy: 93.89	Elapsed: 151.2 min
+[16:19:03] Train (epoch 36/50) [300/1000 (30%)]	Lr: 0.000100	Loss: 0.114892	Accuracy: 96.37	Elapsed: 151.4 min
+[16:19:13] Train (epoch 36/50) [400/1000 (40%)]	Lr: 0.000100	Loss: 0.151254	Accuracy: 94.75	Elapsed: 151.5 min
+[16:19:22] Train (epoch 36/50) [500/1000 (50%)]	Lr: 0.000100	Loss: 0.142935	Accuracy: 94.09	Elapsed: 151.7 min
+[16:19:32] Train (epoch 36/50) [600/1000 (60%)]	Lr: 0.000100	Loss: 0.125516	Accuracy: 93.84	Elapsed: 151.8 min
+[16:19:41] Train (epoch 36/50) [700/1000 (70%)]	Lr: 0.000100	Loss: 0.115214	Accuracy: 91.49	Elapsed: 152.0 min
+[16:19:51] Train (epoch 36/50) [800/1000 (80%)]	Lr: 0.000100	Loss: 0.134245	Accuracy: 95.79	Elapsed: 152.2 min
+[16:20:00] Train (epoch 36/50) [900/1000 (90%)]	Lr: 0.000100	Loss: 0.128132	Accuracy: 93.35	Elapsed: 152.3 min
+Confusion matrix :
+[[3960068  196669   99944   37104    8916       0]
+ [ 554025 2114704   20111    7000    2974   37923]
+ [  58528   19480 1013196  188082     266       0]
+ [  14689    2259   94604 1347501     121       0]
+ [  43580    4526    1247      99   96295       0]
+ [  30545   12948       0      91    1755       0]]
+9969250 pixels processed
+Total accuracy : 85.58
+roads: 0.9204
+buildings: 0.7727
+low veg.: 0.7918
+trees: 0.9235
+cars: 0.6607
+clutter: 0.0000
+---
+F1Score :
+roads: 0.8835
+buildings: 0.8314
+low veg.: 0.8078
+trees: 0.8868
+cars: 0.7521
+clutter: 0.0000
+mean F1Score: 0.8323
+---
+Kappa: 0.7923
+[0.79136974 0.71139423 0.67751552 0.79660725 0.6026762  0.        ]
+mean MIoU: 0.7159
+---
+Validation @ epoch 36 iter 36000: mIoU 0.7159 (35.0 s)  (best 0.7769)
+[16:20:45] Train (epoch 37/50) [0/1000 (0%)]	Lr: 0.000100	Loss: 0.132692	Accuracy: 94.87	Elapsed: 153.1 min
+[16:20:54] Train (epoch 37/50) [100/1000 (10%)]	Lr: 0.000100	Loss: 0.147273	Accuracy: 93.15	Elapsed: 153.2 min
+[16:21:04] Train (epoch 37/50) [200/1000 (20%)]	Lr: 0.000100	Loss: 0.123022	Accuracy: 96.35	Elapsed: 153.4 min
+[16:21:13] Train (epoch 37/50) [300/1000 (30%)]	Lr: 0.000100	Loss: 0.103006	Accuracy: 93.81	Elapsed: 153.5 min
+[16:21:23] Train (epoch 37/50) [400/1000 (40%)]	Lr: 0.000100	Loss: 0.111342	Accuracy: 96.07	Elapsed: 153.7 min
+[16:21:32] Train (epoch 37/50) [500/1000 (50%)]	Lr: 0.000100	Loss: 0.128397	Accuracy: 95.12	Elapsed: 153.9 min
+[16:21:42] Train (epoch 37/50) [600/1000 (60%)]	Lr: 0.000100	Loss: 0.126929	Accuracy: 93.06	Elapsed: 154.0 min
+[16:21:51] Train (epoch 37/50) [700/1000 (70%)]	Lr: 0.000100	Loss: 0.154503	Accuracy: 94.63	Elapsed: 154.2 min
+[16:22:01] Train (epoch 37/50) [800/1000 (80%)]	Lr: 0.000100	Loss: 0.118414	Accuracy: 96.49	Elapsed: 154.3 min
+[16:22:10] Train (epoch 37/50) [900/1000 (90%)]	Lr: 0.000100	Loss: 0.106833	Accuracy: 97.57	Elapsed: 154.5 min
+Confusion matrix :
+[[3945140  202686  110571   35261    9043       0]
+ [ 557388 2111717   22172    6790    3308   35362]
+ [  53067   18516 1027701  179959     309       0]
+ [  13147    2145  103556 1340179     147       0]
+ [  42978    4422    1979     114   96254       0]
+ [  30400   12734       0     102    2103       0]]
+9969250 pixels processed
+Total accuracy : 85.47
+roads: 0.9169
+buildings: 0.7716
+low veg.: 0.8032
+trees: 0.9185
+cars: 0.6604
+clutter: 0.0000
+---
+F1Score :
+roads: 0.8821
+buildings: 0.8299
+low veg.: 0.8075
+trees: 0.8871
+cars: 0.7493
+clutter: 0.0000
+mean F1Score: 0.8312
+---
+Kappa: 0.7909
+[0.78907834 0.70928679 0.67708571 0.79706138 0.59912733 0.        ]
+mean MIoU: 0.7143
+---
+Validation @ epoch 37 iter 37000: mIoU 0.7143 (35.0 s)  (best 0.7769)
+[16:22:55] Train (epoch 38/50) [0/1000 (0%)]	Lr: 0.000100	Loss: 0.096604	Accuracy: 94.73	Elapsed: 155.2 min
+[16:23:04] Train (epoch 38/50) [100/1000 (10%)]	Lr: 0.000100	Loss: 0.124766	Accuracy: 90.87	Elapsed: 155.4 min
+[16:23:14] Train (epoch 38/50) [200/1000 (20%)]	Lr: 0.000100	Loss: 0.117136	Accuracy: 97.54	Elapsed: 155.5 min
+[16:23:23] Train (epoch 38/50) [300/1000 (30%)]	Lr: 0.000100	Loss: 0.159243	Accuracy: 91.05	Elapsed: 155.7 min
+[16:23:33] Train (epoch 38/50) [400/1000 (40%)]	Lr: 0.000100	Loss: 0.125852	Accuracy: 94.56	Elapsed: 155.9 min
+[16:23:42] Train (epoch 38/50) [500/1000 (50%)]	Lr: 0.000100	Loss: 0.167672	Accuracy: 94.52	Elapsed: 156.0 min
+[16:23:52] Train (epoch 38/50) [600/1000 (60%)]	Lr: 0.000100	Loss: 0.140312	Accuracy: 94.63	Elapsed: 156.2 min
+[16:24:01] Train (epoch 38/50) [700/1000 (70%)]	Lr: 0.000100	Loss: 0.135620	Accuracy: 94.75	Elapsed: 156.3 min
+[16:24:11] Train (epoch 38/50) [800/1000 (80%)]	Lr: 0.000100	Loss: 0.105353	Accuracy: 96.83	Elapsed: 156.5 min
+[16:24:20] Train (epoch 38/50) [900/1000 (90%)]	Lr: 0.000100	Loss: 0.139494	Accuracy: 99.07	Elapsed: 156.7 min
+Confusion matrix :
+[[3947788  204900  105813   36177    8023       0]
+ [ 533957 2126652   21313    6869    2879   45067]
+ [  54901   19644 1025812  178934     261       0]
+ [  13884    2266  100341 1342545     138       0]
+ [  44741    4134    1489     114   95269       0]
+ [  31018   12261       0      86    1955      19]]
+9969250 pixels processed
+Total accuracy : 85.64
+roads: 0.9175
+buildings: 0.7771
+low veg.: 0.8017
+trees: 0.9201
+cars: 0.6537
+clutter: 0.0004
+---
+F1Score :
+roads: 0.8843
+buildings: 0.8329
+low veg.: 0.8095
+trees: 0.8880
+cars: 0.7493
+clutter: 0.0004
+mean F1Score: 0.8328
+---
+Kappa: 0.7935
+[7.92537223e-01 7.13655501e-01 6.80017607e-01 7.98490383e-01
+ 5.99164796e-01 2.10163042e-04]
+mean MIoU: 0.7168
+---
+Validation @ epoch 38 iter 38000: mIoU 0.7168 (35.0 s)  (best 0.7769)
+[16:25:05] Train (epoch 39/50) [0/1000 (0%)]	Lr: 0.000100	Loss: 0.137833	Accuracy: 96.24	Elapsed: 157.4 min
+[16:25:14] Train (epoch 39/50) [100/1000 (10%)]	Lr: 0.000100	Loss: 0.128997	Accuracy: 90.36	Elapsed: 157.6 min
+[16:25:24] Train (epoch 39/50) [200/1000 (20%)]	Lr: 0.000100	Loss: 0.162242	Accuracy: 88.42	Elapsed: 157.7 min
+[16:25:33] Train (epoch 39/50) [300/1000 (30%)]	Lr: 0.000100	Loss: 0.094578	Accuracy: 95.02	Elapsed: 157.9 min
+[16:25:43] Train (epoch 39/50) [400/1000 (40%)]	Lr: 0.000100	Loss: 0.148663	Accuracy: 95.41	Elapsed: 158.0 min
+[16:25:52] Train (epoch 39/50) [500/1000 (50%)]	Lr: 0.000100	Loss: 0.146427	Accuracy: 84.45	Elapsed: 158.2 min
+[16:26:02] Train (epoch 39/50) [600/1000 (60%)]	Lr: 0.000100	Loss: 0.119383	Accuracy: 96.28	Elapsed: 158.3 min
+[16:26:11] Train (epoch 39/50) [700/1000 (70%)]	Lr: 0.000100	Loss: 0.117641	Accuracy: 96.12	Elapsed: 158.5 min
+[16:26:21] Train (epoch 39/50) [800/1000 (80%)]	Lr: 0.000100	Loss: 0.128993	Accuracy: 94.75	Elapsed: 158.7 min
+[16:26:30] Train (epoch 39/50) [900/1000 (90%)]	Lr: 0.000100	Loss: 0.124419	Accuracy: 95.22	Elapsed: 158.8 min
+Confusion matrix :
+[[3962275  194687  103307   34391    8041       0]
+ [ 554099 2113305   20180    6554    2818   39781]
+ [  58640   20330 1024694  175640     248       0]
+ [  14773    2416  101289 1340578     118       0]
+ [  45370    3942    1400     113   94922       0]
+ [  31595   12192       0      97    1449       6]]
+9969250 pixels processed
+Total accuracy : 85.62
+roads: 0.9209
+buildings: 0.7722
+low veg.: 0.8008
+trees: 0.9187
+cars: 0.6513
+clutter: 0.0001
+---
+F1Score :
+roads: 0.8835
+buildings: 0.8314
+low veg.: 0.8099
+trees: 0.8888
+cars: 0.7494
+clutter: 0.0001
+mean F1Score: 0.8326
+---
+Kappa: 0.7929
+[7.91318982e-01 7.11477680e-01 6.80530614e-01 7.99882337e-01
+ 5.99175614e-01 7.04887218e-05]
+mean MIoU: 0.7165
+---
+Validation @ epoch 39 iter 39000: mIoU 0.7165 (35.1 s)  (best 0.7769)
+[16:27:15] Train (epoch 40/50) [0/1000 (0%)]	Lr: 0.000100	Loss: 0.127549	Accuracy: 93.89	Elapsed: 159.6 min
+[16:27:24] Train (epoch 40/50) [100/1000 (10%)]	Lr: 0.000100	Loss: 0.145546	Accuracy: 92.86	Elapsed: 159.7 min
+[16:27:34] Train (epoch 40/50) [200/1000 (20%)]	Lr: 0.000100	Loss: 0.109838	Accuracy: 95.64	Elapsed: 159.9 min
+[16:27:43] Train (epoch 40/50) [300/1000 (30%)]	Lr: 0.000100	Loss: 0.150792	Accuracy: 95.55	Elapsed: 160.0 min
+[16:27:53] Train (epoch 40/50) [400/1000 (40%)]	Lr: 0.000100	Loss: 0.109074	Accuracy: 94.25	Elapsed: 160.2 min
+[16:28:02] Train (epoch 40/50) [500/1000 (50%)]	Lr: 0.000100	Loss: 0.127031	Accuracy: 94.74	Elapsed: 160.4 min
+[16:28:12] Train (epoch 40/50) [600/1000 (60%)]	Lr: 0.000100	Loss: 0.105273	Accuracy: 94.81	Elapsed: 160.5 min
+[16:28:21] Train (epoch 40/50) [700/1000 (70%)]	Lr: 0.000100	Loss: 0.096398	Accuracy: 97.35	Elapsed: 160.7 min
+[16:28:31] Train (epoch 40/50) [800/1000 (80%)]	Lr: 0.000100	Loss: 0.134292	Accuracy: 93.68	Elapsed: 160.8 min
+[16:28:40] Train (epoch 40/50) [900/1000 (90%)]	Lr: 0.000100	Loss: 0.126997	Accuracy: 95.59	Elapsed: 161.0 min
+Confusion matrix :
+[[3954287  195938  107483   35671    9322       0]
+ [ 552657 2107701   20787    6980    3347   45265]
+ [  55825   19039 1024618  179761     309       0]
+ [  14511    2235   99386 1342885     157       0]
+ [  43144    3796    1641     115   97051       0]
+ [  31398   11457       0      96    2382       6]]
+9969250 pixels processed
+Total accuracy : 85.53
+roads: 0.9190
+buildings: 0.7702
+low veg.: 0.8008
+trees: 0.9203
+cars: 0.6659
+clutter: 0.0001
+---
+F1Score :
+roads: 0.8832
+buildings: 0.8303
+low veg.: 0.8089
+trees: 0.8880
+cars: 0.7514
+clutter: 0.0001
+mean F1Score: 0.8323
+---
+Kappa: 0.7917
+[7.90820073e-01 7.09854365e-01 6.79072591e-01 7.98482219e-01
+ 6.01814416e-01 6.62222418e-05]
+mean MIoU: 0.7160
+---
+Validation @ epoch 40 iter 40000: mIoU 0.7160 (35.0 s)  (best 0.7769)
+[16:29:25] Train (epoch 41/50) [0/1000 (0%)]	Lr: 0.000100	Loss: 0.123991	Accuracy: 96.27	Elapsed: 161.7 min
+[16:29:34] Train (epoch 41/50) [100/1000 (10%)]	Lr: 0.000100	Loss: 0.115375	Accuracy: 96.09	Elapsed: 161.9 min
+[16:29:44] Train (epoch 41/50) [200/1000 (20%)]	Lr: 0.000100	Loss: 0.145142	Accuracy: 92.20	Elapsed: 162.1 min
+[16:29:53] Train (epoch 41/50) [300/1000 (30%)]	Lr: 0.000100	Loss: 0.170198	Accuracy: 94.69	Elapsed: 162.2 min
+[16:30:03] Train (epoch 41/50) [400/1000 (40%)]	Lr: 0.000100	Loss: 0.135312	Accuracy: 93.68	Elapsed: 162.4 min
+[16:30:12] Train (epoch 41/50) [500/1000 (50%)]	Lr: 0.000100	Loss: 0.092545	Accuracy: 98.51	Elapsed: 162.5 min
+[16:30:22] Train (epoch 41/50) [600/1000 (60%)]	Lr: 0.000100	Loss: 0.122828	Accuracy: 97.39	Elapsed: 162.7 min
+[16:30:32] Train (epoch 41/50) [700/1000 (70%)]	Lr: 0.000100	Loss: 0.137478	Accuracy: 97.92	Elapsed: 162.8 min
+[16:30:41] Train (epoch 41/50) [800/1000 (80%)]	Lr: 0.000100	Loss: 0.119957	Accuracy: 98.49	Elapsed: 163.0 min
+[16:30:51] Train (epoch 41/50) [900/1000 (90%)]	Lr: 0.000100	Loss: 0.151248	Accuracy: 93.65	Elapsed: 163.2 min
+Confusion matrix :
+[[3936210  210556  113105   33848    8982       0]
+ [ 537508 2132090   21546    6705    2797   36091]
+ [  52942   20604 1027667  178047     292       0]
+ [  14012    2413  101470 1341118     161       0]
+ [  42018    4694    2124     132   96779       0]
+ [  30857   12450       0      90    1942       0]]
+9969250 pixels processed
+Total accuracy : 85.60
+roads: 0.9148
+buildings: 0.7791
+low veg.: 0.8031
+trees: 0.9191
+cars: 0.6640
+clutter: 0.0000
+---
+F1Score :
+roads: 0.8829
+buildings: 0.8329
+low veg.: 0.8074
+trees: 0.8884
+cars: 0.7540
+clutter: 0.0000
+mean F1Score: 0.8331
+---
+Kappa: 0.7929
+[0.79039758 0.71368128 0.67707803 0.7992379  0.60516755 0.        ]
+mean MIoU: 0.7171
+---
+Validation @ epoch 41 iter 41000: mIoU 0.7171 (35.0 s)  (best 0.7769)
+[16:31:35] Train (epoch 42/50) [0/1000 (0%)]	Lr: 0.000100	Loss: 0.150364	Accuracy: 98.75	Elapsed: 163.9 min
+[16:31:45] Train (epoch 42/50) [100/1000 (10%)]	Lr: 0.000100	Loss: 0.162715	Accuracy: 91.08	Elapsed: 164.1 min
+[16:31:54] Train (epoch 42/50) [200/1000 (20%)]	Lr: 0.000100	Loss: 0.133639	Accuracy: 96.51	Elapsed: 164.2 min
+[16:32:04] Train (epoch 42/50) [300/1000 (30%)]	Lr: 0.000100	Loss: 0.111832	Accuracy: 93.44	Elapsed: 164.4 min
+[16:32:13] Train (epoch 42/50) [400/1000 (40%)]	Lr: 0.000100	Loss: 0.128153	Accuracy: 93.17	Elapsed: 164.5 min
+[16:32:23] Train (epoch 42/50) [500/1000 (50%)]	Lr: 0.000100	Loss: 0.140650	Accuracy: 95.64	Elapsed: 164.7 min
+[16:32:32] Train (epoch 42/50) [600/1000 (60%)]	Lr: 0.000100	Loss: 0.101516	Accuracy: 95.54	Elapsed: 164.9 min
+[16:32:42] Train (epoch 42/50) [700/1000 (70%)]	Lr: 0.000100	Loss: 0.135285	Accuracy: 94.93	Elapsed: 165.0 min
+[16:32:51] Train (epoch 42/50) [800/1000 (80%)]	Lr: 0.000100	Loss: 0.124481	Accuracy: 94.52	Elapsed: 165.2 min
+[16:33:01] Train (epoch 42/50) [900/1000 (90%)]	Lr: 0.000100	Loss: 0.124612	Accuracy: 97.88	Elapsed: 165.3 min
+Confusion matrix :
+[[3952576  199555  108730   33802    8038       0]
+ [ 556231 2111594   21394    6609    2849   38060]
+ [  55942   18870 1030003  174469     268       0]
+ [  14379    2281  102310 1340084     120       0]
+ [  43849    4609    1860     117   95312       0]
+ [  30900   12811       0      90    1538       0]]
+9969250 pixels processed
+Total accuracy : 85.56
+roads: 0.9186
+buildings: 0.7716
+low veg.: 0.8050
+trees: 0.9184
+cars: 0.6540
+clutter: 0.0000
+---
+F1Score :
+roads: 0.8826
+buildings: 0.8303
+low veg.: 0.8098
+trees: 0.8891
+cars: 0.7509
+clutter: 0.0000
+mean F1Score: 0.8325
+---
+Kappa: 0.7921
+[0.78988298 0.70981218 0.68038823 0.80040328 0.60110999 0.        ]
+mean MIoU: 0.7163
+---
+Validation @ epoch 42 iter 42000: mIoU 0.7163 (35.0 s)  (best 0.7769)
+[16:33:45] Train (epoch 43/50) [0/1000 (0%)]	Lr: 0.000100	Loss: 0.111242	Accuracy: 95.19	Elapsed: 166.1 min
+[16:33:55] Train (epoch 43/50) [100/1000 (10%)]	Lr: 0.000100	Loss: 0.134643	Accuracy: 95.79	Elapsed: 166.2 min
+[16:34:04] Train (epoch 43/50) [200/1000 (20%)]	Lr: 0.000100	Loss: 0.123710	Accuracy: 95.69	Elapsed: 166.4 min
+[16:34:14] Train (epoch 43/50) [300/1000 (30%)]	Lr: 0.000100	Loss: 0.122022	Accuracy: 95.50	Elapsed: 166.5 min
+[16:34:23] Train (epoch 43/50) [400/1000 (40%)]	Lr: 0.000100	Loss: 0.118000	Accuracy: 96.36	Elapsed: 166.7 min
+[16:34:33] Train (epoch 43/50) [500/1000 (50%)]	Lr: 0.000100	Loss: 0.110945	Accuracy: 96.30	Elapsed: 166.9 min
+[16:34:42] Train (epoch 43/50) [600/1000 (60%)]	Lr: 0.000100	Loss: 0.133585	Accuracy: 96.17	Elapsed: 167.0 min
+[16:34:52] Train (epoch 43/50) [700/1000 (70%)]	Lr: 0.000100	Loss: 0.132647	Accuracy: 97.31	Elapsed: 167.2 min
+[16:35:01] Train (epoch 43/50) [800/1000 (80%)]	Lr: 0.000100	Loss: 0.114139	Accuracy: 95.57	Elapsed: 167.3 min
+[16:35:11] Train (epoch 43/50) [900/1000 (90%)]	Lr: 0.000100	Loss: 0.125540	Accuracy: 96.22	Elapsed: 167.5 min
+Confusion matrix :
+[[3947066  201614  112182   33470    8369       0]
+ [ 554459 2117478   21390    6581    2891   33938]
+ [  53092   19015 1034866  172306     273       0]
+ [  13940    2228  105855 1337005     146       0]
+ [  43727    4406    1622     120   95872       0]
+ [  30782   12761       0      99    1697       0]]
+9969250 pixels processed
+Total accuracy : 85.59
+roads: 0.9173
+buildings: 0.7737
+low veg.: 0.8088
+trees: 0.9163
+cars: 0.6578
+clutter: 0.0000
+---
+F1Score :
+roads: 0.8824
+buildings: 0.8313
+low veg.: 0.8099
+trees: 0.8887
+cars: 0.7520
+clutter: 0.0000
+mean F1Score: 0.8329
+---
+Kappa: 0.7925
+[0.78961834 0.71133625 0.6805638  0.79976372 0.60250247 0.        ]
+mean MIoU: 0.7168
+---
+Validation @ epoch 43 iter 43000: mIoU 0.7168 (35.0 s)  (best 0.7769)
+[16:35:55] Train (epoch 44/50) [0/1000 (0%)]	Lr: 0.000100	Loss: 0.117842	Accuracy: 92.77	Elapsed: 168.2 min
+[16:36:05] Train (epoch 44/50) [100/1000 (10%)]	Lr: 0.000100	Loss: 0.120565	Accuracy: 95.32	Elapsed: 168.4 min
+[16:36:14] Train (epoch 44/50) [200/1000 (20%)]	Lr: 0.000100	Loss: 0.107254	Accuracy: 95.49	Elapsed: 168.6 min
+[16:36:24] Train (epoch 44/50) [300/1000 (30%)]	Lr: 0.000100	Loss: 0.114288	Accuracy: 95.21	Elapsed: 168.7 min
+[16:36:33] Train (epoch 44/50) [400/1000 (40%)]	Lr: 0.000100	Loss: 0.124058	Accuracy: 95.80	Elapsed: 168.9 min
+[16:36:43] Train (epoch 44/50) [500/1000 (50%)]	Lr: 0.000100	Loss: 0.132999	Accuracy: 93.03	Elapsed: 169.0 min
+[16:36:52] Train (epoch 44/50) [600/1000 (60%)]	Lr: 0.000100	Loss: 0.112671	Accuracy: 92.02	Elapsed: 169.2 min
+[16:37:02] Train (epoch 44/50) [700/1000 (70%)]	Lr: 0.000100	Loss: 0.123040	Accuracy: 92.77	Elapsed: 169.3 min
+[16:37:11] Train (epoch 44/50) [800/1000 (80%)]	Lr: 0.000100	Loss: 0.121831	Accuracy: 94.80	Elapsed: 169.5 min
+[16:37:21] Train (epoch 44/50) [900/1000 (90%)]	Lr: 0.000100	Loss: 0.114127	Accuracy: 97.72	Elapsed: 169.7 min
+Confusion matrix :
+[[3937992  214014  106811   35270    8614       0]
+ [ 525990 2127969   20014    6950    2677   53137]
+ [  54949   20158 1020360  183797     288       0]
+ [  13641    2485   99469 1343450     129       0]
+ [  42932    5075    1643     147   95950       0]
+ [  29728   13925       0     104    1551      31]]
+9969250 pixels processed
+Total accuracy : 85.52
+roads: 0.9152
+buildings: 0.7776
+low veg.: 0.7974
+trees: 0.9207
+cars: 0.6583
+clutter: 0.0007
+---
+F1Score :
+roads: 0.8842
+buildings: 0.8312
+low veg.: 0.8073
+trees: 0.8871
+cars: 0.7527
+clutter: 0.0006
+mean F1Score: 0.8325
+---
+Kappa: 0.7919
+[7.92361921e-01 7.11125941e-01 6.76860660e-01 7.97090615e-01
+ 6.03436348e-01 3.14797514e-04]
+mean MIoU: 0.7162
+---
+Validation @ epoch 44 iter 44000: mIoU 0.7162 (36.3 s)  (best 0.7769)
+[16:38:07] Train (epoch 45/50) [0/1000 (0%)]	Lr: 0.000100	Loss: 0.113811	Accuracy: 95.43	Elapsed: 170.4 min
+[16:38:16] Train (epoch 45/50) [100/1000 (10%)]	Lr: 0.000100	Loss: 0.105474	Accuracy: 96.10	Elapsed: 170.6 min
+[16:38:26] Train (epoch 45/50) [200/1000 (20%)]	Lr: 0.000100	Loss: 0.149776	Accuracy: 92.53	Elapsed: 170.7 min
+[16:38:35] Train (epoch 45/50) [300/1000 (30%)]	Lr: 0.000100	Loss: 0.109641	Accuracy: 94.99	Elapsed: 170.9 min
+[16:38:45] Train (epoch 45/50) [400/1000 (40%)]	Lr: 0.000100	Loss: 0.123771	Accuracy: 91.74	Elapsed: 171.1 min
+[16:38:54] Train (epoch 45/50) [500/1000 (50%)]	Lr: 0.000100	Loss: 0.131703	Accuracy: 93.29	Elapsed: 171.2 min
+[16:39:04] Train (epoch 45/50) [600/1000 (60%)]	Lr: 0.000100	Loss: 0.121796	Accuracy: 96.34	Elapsed: 171.4 min
+[16:39:13] Train (epoch 45/50) [700/1000 (70%)]	Lr: 0.000100	Loss: 0.107643	Accuracy: 96.91	Elapsed: 171.5 min
+[16:39:23] Train (epoch 45/50) [800/1000 (80%)]	Lr: 0.000100	Loss: 0.129011	Accuracy: 98.84	Elapsed: 171.7 min
+[16:39:32] Train (epoch 45/50) [900/1000 (90%)]	Lr: 0.000100	Loss: 0.127230	Accuracy: 94.97	Elapsed: 171.9 min
+Confusion matrix :
+[[3982038  176396  103118   32563    8586       0]
+ [ 580822 2082115   20517    6594    3030   43659]
+ [  58922   18627 1029997  171703     303       0]
+ [  15368    2238  103313 1338100     155       0]
+ [  43476    3932    1370     111   96858       0]
+ [  30446   12737       0      99    2057       0]]
+9969250 pixels processed
+Total accuracy : 85.55
+roads: 0.9255
+buildings: 0.7608
+low veg.: 0.8050
+trees: 0.9170
+cars: 0.6646
+clutter: 0.0000
+---
+F1Score :
+roads: 0.8835
+buildings: 0.8274
+low veg.: 0.8117
+trees: 0.8896
+cars: 0.7545
+clutter: 0.0000
+mean F1Score: 0.8334
+---
+Kappa: 0.7918
+[0.79138468 0.70564215 0.68308077 0.80114043 0.60582444 0.        ]
+mean MIoU: 0.7174
+---
+Validation @ epoch 45 iter 45000: mIoU 0.7174 (35.0 s)  (best 0.7769)
+[16:40:17] Train (epoch 46/50) [0/1000 (0%)]	Lr: 0.000010	Loss: 0.098904	Accuracy: 95.81	Elapsed: 172.6 min
+[16:40:26] Train (epoch 46/50) [100/1000 (10%)]	Lr: 0.000010	Loss: 0.132055	Accuracy: 92.62	Elapsed: 172.8 min
+[16:40:36] Train (epoch 46/50) [200/1000 (20%)]	Lr: 0.000010	Loss: 0.119315	Accuracy: 94.91	Elapsed: 172.9 min
+[16:40:45] Train (epoch 46/50) [300/1000 (30%)]	Lr: 0.000010	Loss: 0.123056	Accuracy: 90.91	Elapsed: 173.1 min
+[16:40:55] Train (epoch 46/50) [400/1000 (40%)]	Lr: 0.000010	Loss: 0.117576	Accuracy: 93.00	Elapsed: 173.2 min
+[16:41:04] Train (epoch 46/50) [500/1000 (50%)]	Lr: 0.000010	Loss: 0.149682	Accuracy: 97.51	Elapsed: 173.4 min
+[16:41:14] Train (epoch 46/50) [600/1000 (60%)]	Lr: 0.000010	Loss: 0.130512	Accuracy: 91.32	Elapsed: 173.5 min
+[16:41:23] Train (epoch 46/50) [700/1000 (70%)]	Lr: 0.000010	Loss: 0.114974	Accuracy: 94.05	Elapsed: 173.7 min
+[16:41:33] Train (epoch 46/50) [800/1000 (80%)]	Lr: 0.000010	Loss: 0.119310	Accuracy: 94.38	Elapsed: 173.9 min
+[16:41:42] Train (epoch 46/50) [900/1000 (90%)]	Lr: 0.000010	Loss: 0.147871	Accuracy: 96.04	Elapsed: 174.0 min
+Confusion matrix :
+[[3963818  184245  110888   34997    8753       0]
+ [ 586838 2088385   21942    6912    3017   29643]
+ [  53720   18720 1031107  175728     277       0]
+ [  13705    2190  101277 1341855     147       0]
+ [  43184    3933    1822     120   96688       0]
+ [  30714   12458       0      97    2070       0]]
+9969250 pixels processed
+Total accuracy : 85.48
+roads: 0.9212
+buildings: 0.7631
+low veg.: 0.8058
+trees: 0.9196
+cars: 0.6634
+clutter: 0.0000
+---
+F1Score :
+roads: 0.8814
+buildings: 0.8276
+low veg.: 0.8098
+trees: 0.8890
+cars: 0.7533
+clutter: 0.0000
+mean F1Score: 0.8322
+---
+Kappa: 0.7908
+[0.78790036 0.70594497 0.68038266 0.8001387  0.60425846 0.        ]
+mean MIoU: 0.7157
+---
+Validation @ epoch 46 iter 46000: mIoU 0.7157 (35.0 s)  (best 0.7769)
+[16:42:27] Train (epoch 47/50) [0/1000 (0%)]	Lr: 0.000010	Loss: 0.115448	Accuracy: 93.14	Elapsed: 174.8 min
+[16:42:36] Train (epoch 47/50) [100/1000 (10%)]	Lr: 0.000010	Loss: 0.124664	Accuracy: 96.15	Elapsed: 174.9 min
+[16:42:46] Train (epoch 47/50) [200/1000 (20%)]	Lr: 0.000010	Loss: 0.120102	Accuracy: 95.01	Elapsed: 175.1 min
+[16:42:55] Train (epoch 47/50) [300/1000 (30%)]	Lr: 0.000010	Loss: 0.120071	Accuracy: 90.44	Elapsed: 175.2 min
+[16:43:05] Train (epoch 47/50) [400/1000 (40%)]	Lr: 0.000010	Loss: 0.117921	Accuracy: 94.36	Elapsed: 175.4 min
+[16:43:14] Train (epoch 47/50) [500/1000 (50%)]	Lr: 0.000010	Loss: 0.088160	Accuracy: 98.63	Elapsed: 175.6 min
+[16:43:24] Train (epoch 47/50) [600/1000 (60%)]	Lr: 0.000010	Loss: 0.145061	Accuracy: 96.08	Elapsed: 175.7 min
+[16:43:33] Train (epoch 47/50) [700/1000 (70%)]	Lr: 0.000010	Loss: 0.122993	Accuracy: 94.46	Elapsed: 175.9 min
+[16:43:43] Train (epoch 47/50) [800/1000 (80%)]	Lr: 0.000010	Loss: 0.121988	Accuracy: 96.40	Elapsed: 176.0 min
+[16:43:52] Train (epoch 47/50) [900/1000 (90%)]	Lr: 0.000010	Loss: 0.129052	Accuracy: 95.06	Elapsed: 176.2 min
+Confusion matrix :
+[[3962129  190789  105415   35681    8687       0]
+ [ 559924 2102508   20736    7076    3114   43379]
+ [  56847   19405 1019907  183106     287       0]
+ [  13975    2290   98633 1344128     148       0]
+ [  43696    3963    1606     140   96342       0]
+ [  30334   12667       0     109    2229       0]]
+9969250 pixels processed
+Total accuracy : 85.51
+roads: 0.9208
+buildings: 0.7683
+low veg.: 0.7971
+trees: 0.9212
+cars: 0.6610
+clutter: 0.0000
+---
+F1Score :
+roads: 0.8835
+buildings: 0.8297
+low veg.: 0.8076
+trees: 0.8874
+cars: 0.7510
+clutter: 0.0000
+mean F1Score: 0.8318
+---
+Kappa: 0.7914
+[0.79124258 0.70890547 0.67725517 0.7975667  0.60134072 0.        ]
+mean MIoU: 0.7153
+---
+Validation @ epoch 47 iter 47000: mIoU 0.7153 (35.0 s)  (best 0.7769)
+[16:44:37] Train (epoch 48/50) [0/1000 (0%)]	Lr: 0.000010	Loss: 0.121166	Accuracy: 98.19	Elapsed: 176.9 min
+[16:44:46] Train (epoch 48/50) [100/1000 (10%)]	Lr: 0.000010	Loss: 0.123038	Accuracy: 94.31	Elapsed: 177.1 min
+[16:44:56] Train (epoch 48/50) [200/1000 (20%)]	Lr: 0.000010	Loss: 0.133563	Accuracy: 94.43	Elapsed: 177.2 min
+[16:45:05] Train (epoch 48/50) [300/1000 (30%)]	Lr: 0.000010	Loss: 0.127122	Accuracy: 94.83	Elapsed: 177.4 min
+[16:45:15] Train (epoch 48/50) [400/1000 (40%)]	Lr: 0.000010	Loss: 0.118501	Accuracy: 97.11	Elapsed: 177.6 min
+[16:45:24] Train (epoch 48/50) [500/1000 (50%)]	Lr: 0.000010	Loss: 0.129599	Accuracy: 93.52	Elapsed: 177.7 min
+[16:45:34] Train (epoch 48/50) [600/1000 (60%)]	Lr: 0.000010	Loss: 0.114129	Accuracy: 96.80	Elapsed: 177.9 min
+[16:45:43] Train (epoch 48/50) [700/1000 (70%)]	Lr: 0.000010	Loss: 0.113225	Accuracy: 95.06	Elapsed: 178.0 min
+[16:45:53] Train (epoch 48/50) [800/1000 (80%)]	Lr: 0.000010	Loss: 0.119255	Accuracy: 94.00	Elapsed: 178.2 min
+[16:46:02] Train (epoch 48/50) [900/1000 (90%)]	Lr: 0.000010	Loss: 0.114975	Accuracy: 96.30	Elapsed: 178.4 min
+Confusion matrix :
+[[3966857  184039  109884   33254    8667       0]
+ [ 568496 2090835   21901    6753    3086   45666]
+ [  55416   18637 1029874  175333     292       0]
+ [  15045    2161  101979 1339823     166       0]
+ [  43413    3943    1717     118   96556       0]
+ [  30903   12395       0      92    1949       0]]
+9969250 pixels processed
+Total accuracy : 85.50
+roads: 0.9219
+buildings: 0.7640
+low veg.: 0.8049
+trees: 0.9182
+cars: 0.6625
+clutter: 0.0000
+---
+F1Score :
+roads: 0.8832
+buildings: 0.8283
+low veg.: 0.8094
+trees: 0.8889
+cars: 0.7530
+clutter: 0.0000
+mean F1Score: 0.8325
+---
+Kappa: 0.7912
+[0.79084481 0.7068618  0.67977001 0.80002615 0.60382597 0.        ]
+mean MIoU: 0.7163
+---
+Validation @ epoch 48 iter 48000: mIoU 0.7163 (35.0 s)  (best 0.7769)
+[16:46:47] Train (epoch 49/50) [0/1000 (0%)]	Lr: 0.000010	Loss: 0.128705	Accuracy: 94.96	Elapsed: 179.1 min
+[16:46:56] Train (epoch 49/50) [100/1000 (10%)]	Lr: 0.000010	Loss: 0.126473	Accuracy: 94.71	Elapsed: 179.3 min
+[16:47:06] Train (epoch 49/50) [200/1000 (20%)]	Lr: 0.000010	Loss: 0.118648	Accuracy: 94.15	Elapsed: 179.4 min
+[16:47:15] Train (epoch 49/50) [300/1000 (30%)]	Lr: 0.000010	Loss: 0.136483	Accuracy: 93.94	Elapsed: 179.6 min
+[16:47:25] Train (epoch 49/50) [400/1000 (40%)]	Lr: 0.000010	Loss: 0.121468	Accuracy: 93.80	Elapsed: 179.7 min
+[16:47:34] Train (epoch 49/50) [500/1000 (50%)]	Lr: 0.000010	Loss: 0.125430	Accuracy: 93.19	Elapsed: 179.9 min
+[16:47:44] Train (epoch 49/50) [600/1000 (60%)]	Lr: 0.000010	Loss: 0.120615	Accuracy: 94.85	Elapsed: 180.1 min
+[16:47:53] Train (epoch 49/50) [700/1000 (70%)]	Lr: 0.000010	Loss: 0.105551	Accuracy: 95.05	Elapsed: 180.2 min
+[16:48:03] Train (epoch 49/50) [800/1000 (80%)]	Lr: 0.000010	Loss: 0.115452	Accuracy: 92.08	Elapsed: 180.4 min
+[16:48:12] Train (epoch 49/50) [900/1000 (90%)]	Lr: 0.000010	Loss: 0.127549	Accuracy: 92.35	Elapsed: 180.5 min
+Confusion matrix :
+[[3956475  194779  108141   34384    8922       0]
+ [ 536127 2111920   21132    6675    3062   57821]
+ [  56450   18628 1029574  174589     311       0]
+ [  14306    2268  103091 1339319     190       0]
+ [  42631    4249    1753     103   97011       0]
+ [  30509   12781       0      98    1947       4]]
+9969250 pixels processed
+Total accuracy : 85.61
+roads: 0.9195
+buildings: 0.7717
+low veg.: 0.8046
+trees: 0.9179
+cars: 0.6656
+clutter: 0.0001
+---
+F1Score :
+roads: 0.8852
+buildings: 0.8312
+low veg.: 0.8097
+trees: 0.8886
+cars: 0.7544
+clutter: 0.0001
+mean F1Score: 0.8338
+---
+Kappa: 0.7930
+[7.94038562e-01 7.11217798e-01 6.80184373e-01 7.99582453e-01
+ 6.05641189e-01 3.87747189e-05]
+mean MIoU: 0.7181
+---
+Validation @ epoch 49 iter 49000: mIoU 0.7181 (35.0 s)  (best 0.7769)
+[16:48:57] Train (epoch 50/50) [0/1000 (0%)]	Lr: 0.000010	Loss: 0.130849	Accuracy: 95.65	Elapsed: 181.3 min
+[16:49:06] Train (epoch 50/50) [100/1000 (10%)]	Lr: 0.000010	Loss: 0.140633	Accuracy: 94.35	Elapsed: 181.4 min
+[16:49:16] Train (epoch 50/50) [200/1000 (20%)]	Lr: 0.000010	Loss: 0.116733	Accuracy: 94.79	Elapsed: 181.6 min
+[16:49:25] Train (epoch 50/50) [300/1000 (30%)]	Lr: 0.000010	Loss: 0.127204	Accuracy: 93.31	Elapsed: 181.7 min
+[16:49:35] Train (epoch 50/50) [400/1000 (40%)]	Lr: 0.000010	Loss: 0.120842	Accuracy: 93.49	Elapsed: 181.9 min
+[16:49:44] Train (epoch 50/50) [500/1000 (50%)]	Lr: 0.000010	Loss: 0.111551	Accuracy: 96.06	Elapsed: 182.1 min
+[16:49:54] Train (epoch 50/50) [600/1000 (60%)]	Lr: 0.000010	Loss: 0.145143	Accuracy: 90.65	Elapsed: 182.2 min
+[16:50:04] Train (epoch 50/50) [700/1000 (70%)]	Lr: 0.000010	Loss: 0.119551	Accuracy: 97.46	Elapsed: 182.4 min
+[16:50:13] Train (epoch 50/50) [800/1000 (80%)]	Lr: 0.000010	Loss: 0.091828	Accuracy: 95.57	Elapsed: 182.5 min
+[16:50:23] Train (epoch 50/50) [900/1000 (90%)]	Lr: 0.000010	Loss: 0.136006	Accuracy: 92.61	Elapsed: 182.7 min
+Confusion matrix :
+[[3958249  196228  106466   33804    7954       0]
+ [ 557010 2104387   20911    6620    2839   44970]
+ [  56679   19282 1025887  177434     270       0]
+ [  14547    2417   99137 1342939     134       0]
+ [  43795    4544    1642     111   95655       0]
+ [  30495   13081       0      92    1671       0]]
+9969250 pixels processed
+Total accuracy : 85.53
+roads: 0.9199
+buildings: 0.7689
+low veg.: 0.8018
+trees: 0.9203
+cars: 0.6563
+clutter: 0.0000
+---
+F1Score :
+roads: 0.8832
+buildings: 0.8290
+low veg.: 0.8098
+trees: 0.8893
+cars: 0.7524
+clutter: 0.0000
+mean F1Score: 0.8328
+---
+Kappa: 0.7917
+[0.79082307 0.70800215 0.68042817 0.80068625 0.60306402 0.        ]
+mean MIoU: 0.7166
+---
+Validation @ epoch 50 iter 50000: mIoU 0.7166 (35.0 s)  (best 0.7769)
+Saved final weights to outputs\p2\weights\ViT_Vaihingen_g09_final.pth
+=== Final evaluation (last epoch weights, stride 32) ===
+Confusion matrix :
+[[3958249  196228  106466   33804    7954       0]
+ [ 557010 2104387   20911    6620    2839   44970]
+ [  56679   19282 1025887  177434     270       0]
+ [  14547    2417   99137 1342939     134       0]
+ [  43795    4544    1642     111   95655       0]
+ [  30495   13081       0      92    1671       0]]
+9969250 pixels processed
+Total accuracy : 85.53
+roads: 0.9199
+buildings: 0.7689
+low veg.: 0.8018
+trees: 0.9203
+cars: 0.6563
+clutter: 0.0000
+---
+F1Score :
+roads: 0.8832
+buildings: 0.8290
+low veg.: 0.8098
+trees: 0.8893
+cars: 0.7524
+clutter: 0.0000
+mean F1Score: 0.8328
+---
+Kappa: 0.7917
+[0.79082307 0.70800215 0.68042817 0.80068625 0.60306402 0.        ]
+mean MIoU: 0.7166
+---
+=== Best checkpoint: mIoU 0.7769 at epoch 6 iter 6000 ===
+Done. Summary appended to results/summary.csv

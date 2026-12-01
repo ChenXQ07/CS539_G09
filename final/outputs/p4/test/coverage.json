@@ -1,0 +1,671 @@
+{
+ "model": "UNetformer",
+ "subset": "test",
+ "tiles": [
+  "5",
+  "15",
+  "21",
+  "30"
+ ],
+ "budget": 0.1,
+ "scores": [
+  "outputs/p3/cnn_scores_seed0_test.csv",
+  "outputs/p3/cnn_scores_seed1_test.csv",
+  "outputs/p3/cnn_scores_seed2_test.csv"
+ ],
+ "results": {
+  "conf_score": {
+   "5": {
+    "regions": 8,
+    "budget_px": 441973.80000000005,
+    "selected_px": 437248,
+    "selected_frac": 0.0989307510988208,
+    "covered_err": 165351,
+    "tile_err": 430687,
+    "tile_valid": 4419738,
+    "coverage": 0.38392382402998
+   },
+   "15": {
+    "regions": 9,
+    "budget_px": 439518.0,
+    "selected_px": 437358,
+    "selected_frac": 0.09950855255074878,
+    "covered_err": 69434,
+    "tile_err": 502041,
+    "tile_valid": 4395180,
+    "coverage": 0.1383034453361379
+   },
+   "21": {
+    "regions": 8,
+    "budget_px": 440649.4,
+    "selected_px": 433055,
+    "selected_frac": 0.0982765436648728,
+    "covered_err": 74314,
+    "tile_err": 378570,
+    "tile_valid": 4406494,
+    "coverage": 0.196301872837256
+   },
+   "30": {
+    "regions": 8,
+    "budget_px": 445626.30000000005,
+    "selected_px": 415320,
+    "selected_frac": 0.09319916710481406,
+    "covered_err": 78080,
+    "tile_err": 425395,
+    "tile_valid": 4456263,
+    "coverage": 0.18354705626535336
+   },
+   "all": {
+    "regions": 33,
+    "selected_frac": 0.09746649375554195,
+    "coverage": 0.2229403815182073
+   }
+  },
+  "cnn_score": {
+   "5": {
+    "regions": 8,
+    "budget_px": 441973.80000000005,
+    "selected_px": 427075,
+    "selected_frac": 0.09662903095160845,
+    "covered_err": 67960,
+    "tile_err": 430687,
+    "tile_valid": 4419738,
+    "coverage": 0.1577944075395821
+   },
+   "15": {
+    "regions": 8,
+    "budget_px": 439518.0,
+    "selected_px": 395021,
+    "selected_frac": 0.08987595502345752,
+    "covered_err": 57953,
+    "tile_err": 502041,
+    "tile_valid": 4395180,
+    "coverage": 0.11543479516613185
+   },
+   "21": {
+    "regions": 8,
+    "budget_px": 440649.4,
+    "selected_px": 427361,
+    "selected_frac": 0.09698435990154532,
+    "covered_err": 53768,
+    "tile_err": 378570,
+    "tile_valid": 4406494,
+    "coverage": 0.14202921520458567
+   },
+   "30": {
+    "regions": 8,
+    "budget_px": 445626.30000000005,
+    "selected_px": 404722,
+    "selected_frac": 0.09082094122362168,
+    "covered_err": 47231,
+    "tile_err": 425395,
+    "tile_valid": 4456263,
+    "coverage": 0.11102857344350545
+   },
+   "all": {
+    "regions": 32,
+    "selected_frac": 0.09357446609919008,
+    "coverage": 0.13065751978041024
+   }
+  },
+  "conf_all": {
+   "5": {
+    "regions": 8,
+    "budget_px": 441973.80000000005,
+    "selected_px": 433291,
+    "selected_frac": 0.09803544916010859,
+    "covered_err": 131982,
+    "tile_err": 430687,
+    "tile_valid": 4419738,
+    "coverage": 0.30644528393009307
+   },
+   "15": {
+    "regions": 9,
+    "budget_px": 439518.0,
+    "selected_px": 437358,
+    "selected_frac": 0.09950855255074878,
+    "covered_err": 69434,
+    "tile_err": 502041,
+    "tile_valid": 4395180,
+    "coverage": 0.1383034453361379
+   },
+   "21": {
+    "regions": 8,
+    "budget_px": 440649.4,
+    "selected_px": 432323,
+    "selected_frac": 0.09811042520425535,
+    "covered_err": 69009,
+    "tile_err": 378570,
+    "tile_valid": 4406494,
+    "coverage": 0.18228861240985816
+   },
+   "30": {
+    "regions": 8,
+    "budget_px": 445626.30000000005,
+    "selected_px": 410449,
+    "selected_frac": 0.09210609876481707,
+    "covered_err": 79031,
+    "tile_err": 425395,
+    "tile_valid": 4456263,
+    "coverage": 0.18578262555977385
+   },
+   "all": {
+    "regions": 33,
+    "selected_frac": 0.09692569865663896,
+    "coverage": 0.20121921375856297
+   }
+  },
+  "err_rate": {
+   "5": {
+    "regions": 8,
+    "budget_px": 441973.80000000005,
+    "selected_px": 439633,
+    "selected_frac": 0.09947037584580805,
+    "covered_err": 205930,
+    "tile_err": 430687,
+    "tile_valid": 4419738,
+    "coverage": 0.4781430598090957
+   },
+   "15": {
+    "regions": 8,
+    "budget_px": 439518.0,
+    "selected_px": 392834,
+    "selected_frac": 0.08937836448109066,
+    "covered_err": 96712,
+    "tile_err": 502041,
+    "tile_valid": 4395180,
+    "coverage": 0.1926376531000456
+   },
+   "21": {
+    "regions": 7,
+    "budget_px": 440649.4,
+    "selected_px": 386216,
+    "selected_frac": 0.08764700462544599,
+    "covered_err": 89146,
+    "tile_err": 378570,
+    "tile_valid": 4406494,
+    "coverage": 0.23548088860712682
+   },
+   "30": {
+    "regions": 8,
+    "budget_px": 445626.30000000005,
+    "selected_px": 405312,
+    "selected_frac": 0.09095333915435422,
+    "covered_err": 95936,
+    "tile_err": 425395,
+    "tile_valid": 4456263,
+    "coverage": 0.22552216175554485
+   },
+   "all": {
+    "regions": 31,
+    "selected_frac": 0.09186700174089636,
+    "coverage": 0.280834897129199
+   }
+  },
+  "random": {
+   "5": {
+    "regions": 7.521,
+    "budget_px": 441973.7999999999,
+    "selected_px": 415124.3105,
+    "selected_frac": 0.09392509476806092,
+    "covered_err": 41006.725,
+    "tile_err": 430687.0,
+    "tile_valid": 4419738.0,
+    "coverage": 0.09521235839484359
+   },
+   "15": {
+    "regions": 8.057,
+    "budget_px": 439518.0,
+    "selected_px": 402089.9805,
+    "selected_frac": 0.09148430337324069,
+    "covered_err": 46042.453,
+    "tile_err": 502041.0,
+    "tile_valid": 4395180.0,
+    "coverage": 0.09171054356118324
+   },
+   "21": {
+    "regions": 7.534,
+    "budget_px": 440649.40000000014,
+    "selected_px": 414445.3225,
+    "selected_frac": 0.09405330462267734,
+    "covered_err": 35492.4815,
+    "tile_err": 378570.0,
+    "tile_valid": 4406494.0,
+    "coverage": 0.09375407850595663
+   },
+   "30": {
+    "regions": 8.05,
+    "budget_px": 445626.2999999999,
+    "selected_px": 407581.8815,
+    "selected_frac": 0.0914627079909781,
+    "covered_err": 38710.7355,
+    "tile_err": 425395.0,
+    "tile_valid": 4456263.0,
+    "coverage": 0.09099950751654344
+   },
+   "all": {
+    "regions": 31.162,
+    "selected_frac": 0.09272947347431153,
+    "coverage": 0.09285025908436323
+   }
+  }
+ },
+ "cnn_seeds": [
+  {
+   "5": {
+    "regions": 8,
+    "budget_px": 441973.80000000005,
+    "selected_px": 427075,
+    "selected_frac": 0.09662903095160845,
+    "covered_err": 67960,
+    "tile_err": 430687,
+    "tile_valid": 4419738,
+    "coverage": 0.1577944075395821
+   },
+   "15": {
+    "regions": 8,
+    "budget_px": 439518.0,
+    "selected_px": 395021,
+    "selected_frac": 0.08987595502345752,
+    "covered_err": 57953,
+    "tile_err": 502041,
+    "tile_valid": 4395180,
+    "coverage": 0.11543479516613185
+   },
+   "21": {
+    "regions": 8,
+    "budget_px": 440649.4,
+    "selected_px": 427361,
+    "selected_frac": 0.09698435990154532,
+    "covered_err": 53768,
+    "tile_err": 378570,
+    "tile_valid": 4406494,
+    "coverage": 0.14202921520458567
+   },
+   "30": {
+    "regions": 8,
+    "budget_px": 445626.30000000005,
+    "selected_px": 404722,
+    "selected_frac": 0.09082094122362168,
+    "covered_err": 47231,
+    "tile_err": 425395,
+    "tile_valid": 4456263,
+    "coverage": 0.11102857344350545
+   },
+   "all": {
+    "regions": 32,
+    "selected_frac": 0.09357446609919008,
+    "coverage": 0.13065751978041024
+   }
+  },
+  {
+   "5": {
+    "regions": 8,
+    "budget_px": 441973.80000000005,
+    "selected_px": 425896,
+    "selected_frac": 0.09636227305781474,
+    "covered_err": 77185,
+    "tile_err": 430687,
+    "tile_valid": 4419738,
+    "coverage": 0.17921367489615428
+   },
+   "15": {
+    "regions": 8,
+    "budget_px": 439518.0,
+    "selected_px": 395432,
+    "selected_frac": 0.0899694665519956,
+    "covered_err": 61496,
+    "tile_err": 502041,
+    "tile_valid": 4395180,
+    "coverage": 0.12249198770618336
+   },
+   "21": {
+    "regions": 8,
+    "budget_px": 440649.4,
+    "selected_px": 432411,
+    "selected_frac": 0.09813039572957549,
+    "covered_err": 42970,
+    "tile_err": 378570,
+    "tile_valid": 4406494,
+    "coverage": 0.11350608870222152
+   },
+   "30": {
+    "regions": 9,
+    "budget_px": 445626.30000000005,
+    "selected_px": 442516,
+    "selected_frac": 0.09930203850176707,
+    "covered_err": 52498,
+    "tile_err": 425395,
+    "tile_valid": 4456263,
+    "coverage": 0.12341000716980688
+   },
+   "all": {
+    "regions": 33,
+    "selected_frac": 0.09595464335666314,
+    "coverage": 0.13482463509670392
+   }
+  },
+  {
+   "5": {
+    "regions": 8,
+    "budget_px": 441973.80000000005,
+    "selected_px": 429723,
+    "selected_frac": 0.09722816148830542,
+    "covered_err": 67044,
+    "tile_err": 430687,
+    "tile_valid": 4419738,
+    "coverage": 0.155667572970626
+   },
+   "15": {
+    "regions": 8,
+    "budget_px": 439518.0,
+    "selected_px": 392962,
+    "selected_frac": 0.08940748729289813,
+    "covered_err": 62676,
+    "tile_err": 502041,
+    "tile_valid": 4395180,
+    "coverage": 0.1248423933503439
+   },
+   "21": {
+    "regions": 8,
+    "budget_px": 440649.4,
+    "selected_px": 435480,
+    "selected_frac": 0.09882686780011501,
+    "covered_err": 50208,
+    "tile_err": 378570,
+    "tile_valid": 4406494,
+    "coverage": 0.13262540613360804
+   },
+   "30": {
+    "regions": 8,
+    "budget_px": 445626.30000000005,
+    "selected_px": 404746,
+    "selected_frac": 0.09082632690215994,
+    "covered_err": 40231,
+    "tile_err": 425395,
+    "tile_valid": 4456263,
+    "coverage": 0.09457327895250296
+   },
+   "all": {
+    "regions": 32,
+    "selected_frac": 0.09406842245940147,
+    "coverage": 0.1267690950559483
+   }
+  }
+ ],
+ "cnn_seed_summary": {
+  "mean": 13.075041664435416,
+  "min": 12.67690950559483,
+  "max": 13.482463509670392
+ },
+ "marked_errors": [
+  {
+   "tile": "5",
+   "crop_r0_r1_c0_c1": [
+    1534,
+    2301,
+    0,
+    710
+   ],
+   "main_method": "confidence ranking",
+   "regions_in_tile": 80,
+   "found_1": {
+    "pixels": 42621,
+    "region": [
+     2045,
+     2301,
+     244,
+     477
+    ],
+    "center": [
+     2155.5,
+     360.0
+    ],
+    "radius": 115.0,
+    "truth": "buildings",
+    "predicted": "roads",
+    "selected_by": [
+     "confidence ranking"
+    ],
+    "region_true_error_rate": 0.7899450145971021,
+    "region_scores": {
+     "cnn_score": 0.0698366984724998,
+     "conf_score": 0.0622832030057907
+    },
+    "region_ranks": {
+     "cnn_score": 34,
+     "conf_score": 5
+    },
+    "mean_max_prob_on_wrong_pixels": 0.9536838531494141
+   },
+   "missed_2": {
+    "pixels": 46848,
+    "region": [
+     1790,
+     2045,
+     244,
+     477
+    ],
+    "center": [
+     1917.0,
+     360.0
+    ],
+    "radius": 115.0,
+    "truth": "buildings",
+    "predicted": "roads",
+    "selected_by": [],
+    "region_true_error_rate": 0.8312988324504367,
+    "region_scores": {
+     "cnn_score": 0.0390331223607063,
+     "conf_score": 0.028934521600604
+    },
+    "region_ranks": {
+     "cnn_score": 78,
+     "conf_score": 36
+    },
+    "mean_max_prob_on_wrong_pixels": 0.9742168188095093
+   }
+  },
+  {
+   "tile": "15",
+   "crop_r0_r1_c0_c1": [
+    243,
+    936,
+    484,
+    1197
+   ],
+   "main_method": "confidence ranking",
+   "regions_in_tile": 88,
+   "found_1": {
+    "pixels": 3450,
+    "region": [
+     243,
+     474,
+     484,
+     722
+    ],
+    "center": [
+     272.0,
+     538.5
+    ],
+    "radius": 76.5,
+    "truth": "low veg.",
+    "predicted": "roads",
+    "selected_by": [
+     "confidence ranking"
+    ],
+    "region_true_error_rate": 0.1627355547235742,
+    "region_scores": {
+     "cnn_score": 0.128809168934822,
+     "conf_score": 0.0759737119078636
+    },
+    "region_ranks": {
+     "cnn_score": 31,
+     "conf_score": 9
+    },
+    "mean_max_prob_on_wrong_pixels": 0.7878188490867615
+   },
+   "missed_2": {
+    "pixels": 4405,
+    "region": [
+     243,
+     474,
+     722,
+     959
+    ],
+    "center": [
+     404.0,
+     840.0
+    ],
+    "radius": 115.0,
+    "truth": "low veg.",
+    "predicted": "trees",
+    "selected_by": [],
+    "region_true_error_rate": 0.154552579225529,
+    "region_scores": {
+     "cnn_score": 0.111601747572422,
+     "conf_score": 0.0497020632028579
+    },
+    "region_ranks": {
+     "cnn_score": 50,
+     "conf_score": 47
+    },
+    "mean_max_prob_on_wrong_pixels": 0.847844660282135
+   }
+  },
+  {
+   "tile": "21",
+   "crop_r0_r1_c0_c1": [
+    764,
+    1527,
+    0,
+    716
+   ],
+   "main_method": "confidence ranking",
+   "regions_in_tile": 80,
+   "found_1": {
+    "pixels": 14389,
+    "region": [
+     1273,
+     1527,
+     245,
+     481
+    ],
+    "center": [
+     1379.0,
+     346.0
+    ],
+    "radius": 115.0,
+    "truth": "buildings",
+    "predicted": "roads",
+    "selected_by": [
+     "confidence ranking"
+    ],
+    "region_true_error_rate": 0.2852186583863861,
+    "region_scores": {
+     "cnn_score": 0.0542212016880512,
+     "conf_score": 0.1707523167133331
+    },
+    "region_ranks": {
+     "cnn_score": 74,
+     "conf_score": 1
+    },
+    "mean_max_prob_on_wrong_pixels": 0.7355906963348389
+   },
+   "missed_2": {
+    "pixels": 12859,
+    "region": [
+     1273,
+     1527,
+     0,
+     245
+    ],
+    "center": [
+     1331.0,
+     147.5
+    ],
+    "radius": 115.0,
+    "truth": "buildings",
+    "predicted": "roads",
+    "selected_by": [],
+    "region_true_error_rate": 0.35335976591581975,
+    "region_scores": {
+     "cnn_score": 0.1223808899521827,
+     "conf_score": 0.0709201321005821
+    },
+    "region_ranks": {
+     "cnn_score": 33,
+     "conf_score": 9
+    },
+    "mean_max_prob_on_wrong_pixels": 0.8949590921401978
+   }
+  },
+  {
+   "tile": "30",
+   "crop_r0_r1_c0_c1": [
+    935,
+    1627,
+    727,
+    1446
+   ],
+   "main_method": "confidence ranking",
+   "regions_in_tile": 88,
+   "found_1": {
+    "pixels": 4525,
+    "region": [
+     935,
+     1166,
+     967,
+     1207
+    ],
+    "center": [
+     1109.0,
+     1126.5
+    ],
+    "radius": 78.0,
+    "truth": "buildings",
+    "predicted": "roads",
+    "selected_by": [
+     "confidence ranking"
+    ],
+    "region_true_error_rate": 0.20360352862849534,
+    "region_scores": {
+     "cnn_score": 0.1101014912128448,
+     "conf_score": 0.1002959609031677
+    },
+    "region_ranks": {
+     "cnn_score": 38,
+     "conf_score": 4
+    },
+    "mean_max_prob_on_wrong_pixels": 0.7400438785552979
+   },
+   "missed_2": {
+    "pixels": 4535,
+    "region": [
+     1397,
+     1627,
+     967,
+     1207
+    ],
+    "center": [
+     1575.0,
+     1074.5
+    ],
+    "radius": 68.0,
+    "truth": "roads",
+    "predicted": "buildings",
+    "selected_by": [],
+    "region_true_error_rate": 0.1395320839520045,
+    "region_scores": {
+     "cnn_score": 0.1495253443717956,
+     "conf_score": 0.055574182420969
+    },
+    "region_ranks": {
+     "cnn_score": 13,
+     "conf_score": 23
+    },
+    "mean_max_prob_on_wrong_pixels": 0.8387550115585327
+   }
+  }
+ ]
+}

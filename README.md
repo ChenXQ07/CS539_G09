@@ -1,3 +1,7 @@
+## Final integrated system
+
+The final code, saved results, and reproduction instructions are in [final/](final/README.md). Trained weights are available in the [final-weights release](https://github.com/ChenXQ07/CS539_G09/releases/tag/final-weights).
+
 # Urban Semantic Segmentation with UNetFormer
 
 CS539 Group 09 project using the ISPRS Vaihingen dataset and the supplied RSSS_code implementation.

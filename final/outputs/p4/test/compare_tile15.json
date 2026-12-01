@@ -1,0 +1,67 @@
+{
+ "tile": "15",
+ "crop_r0_r1_c0_c1": [
+  243,
+  936,
+  484,
+  1197
+ ],
+ "main_method": "confidence ranking",
+ "regions_in_tile": 88,
+ "found_1": {
+  "pixels": 3450,
+  "region": [
+   243,
+   474,
+   484,
+   722
+  ],
+  "center": [
+   272.0,
+   538.5
+  ],
+  "radius": 76.5,
+  "truth": "low veg.",
+  "predicted": "roads",
+  "selected_by": [
+   "confidence ranking"
+  ],
+  "region_true_error_rate": 0.1627355547235742,
+  "region_scores": {
+   "cnn_score": 0.128809168934822,
+   "conf_score": 0.0759737119078636
+  },
+  "region_ranks": {
+   "cnn_score": 31,
+   "conf_score": 9
+  },
+  "mean_max_prob_on_wrong_pixels": 0.7878188490867615
+ },
+ "missed_2": {
+  "pixels": 4405,
+  "region": [
+   243,
+   474,
+   722,
+   959
+  ],
+  "center": [
+   404.0,
+   840.0
+  ],
+  "radius": 115.0,
+  "truth": "low veg.",
+  "predicted": "trees",
+  "selected_by": [],
+  "region_true_error_rate": 0.154552579225529,
+  "region_scores": {
+   "cnn_score": 0.111601747572422,
+   "conf_score": 0.0497020632028579
+  },
+  "region_ranks": {
+   "cnn_score": 50,
+   "conf_score": 47
+  },
+  "mean_max_prob_on_wrong_pixels": 0.847844660282135
+ }
+}

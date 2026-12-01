@@ -1,0 +1,25 @@
+{
+ "weights": "outputs/p3/error_cnn_seed1.pth",
+ "seed": 1,
+ "train_tiles": [
+  "17",
+  "28"
+ ],
+ "eval_tiles": [
+  "5",
+  "15",
+  "21",
+  "30"
+ ],
+ "n_eval_patches": 336,
+ "eval_mean_err_rate": 0.0981903298544781,
+ "cnn": {
+  "MAE": 0.05885483677801223,
+  "spearman": 0.46600064535314106
+ },
+ "confidence_baseline": {
+  "MAE": 0.05576564781856373,
+  "spearman": 0.7744784977191195
+ },
+ "constant_MAE": 0.06337373062007183
+}

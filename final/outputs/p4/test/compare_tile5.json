@@ -1,0 +1,67 @@
+{
+ "tile": "5",
+ "crop_r0_r1_c0_c1": [
+  1534,
+  2301,
+  0,
+  710
+ ],
+ "main_method": "confidence ranking",
+ "regions_in_tile": 80,
+ "found_1": {
+  "pixels": 42621,
+  "region": [
+   2045,
+   2301,
+   244,
+   477
+  ],
+  "center": [
+   2155.5,
+   360.0
+  ],
+  "radius": 115.0,
+  "truth": "buildings",
+  "predicted": "roads",
+  "selected_by": [
+   "confidence ranking"
+  ],
+  "region_true_error_rate": 0.7899450145971021,
+  "region_scores": {
+   "cnn_score": 0.0698366984724998,
+   "conf_score": 0.0622832030057907
+  },
+  "region_ranks": {
+   "cnn_score": 34,
+   "conf_score": 5
+  },
+  "mean_max_prob_on_wrong_pixels": 0.9536838531494141
+ },
+ "missed_2": {
+  "pixels": 46848,
+  "region": [
+   1790,
+   2045,
+   244,
+   477
+  ],
+  "center": [
+   1917.0,
+   360.0
+  ],
+  "radius": 115.0,
+  "truth": "buildings",
+  "predicted": "roads",
+  "selected_by": [],
+  "region_true_error_rate": 0.8312988324504367,
+  "region_scores": {
+   "cnn_score": 0.0390331223607063,
+   "conf_score": 0.028934521600604
+  },
+  "region_ranks": {
+   "cnn_score": 78,
+   "conf_score": 36
+  },
+  "mean_max_prob_on_wrong_pixels": 0.9742168188095093
+ }
+}

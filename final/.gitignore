@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Data: download from ISPRS, see README (default location ./data/Vaihingen/)
+data/
+
+# Trained weights: published as release assets, fetched by download_weights.py
+*.pth
+*.part
+
+# Large files that the pipeline regenerates
+outputs/p2/export/*/*_prob.npy
+
+# Editor and OS files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

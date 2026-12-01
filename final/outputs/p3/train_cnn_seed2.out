@@ -1,0 +1,11 @@
+epoch  1/10  train MSE 0.00587  eval MAE 0.0646  Spearman 0.477
+epoch  2/10  train MSE 0.00375  eval MAE 0.0601  Spearman 0.491
+epoch  3/10  train MSE 0.00241  eval MAE 0.0592  Spearman 0.493
+epoch  4/10  train MSE 0.00205  eval MAE 0.0594  Spearman 0.496
+epoch  5/10  train MSE 0.00181  eval MAE 0.0615  Spearman 0.495
+epoch  6/10  train MSE 0.00156  eval MAE 0.0580  Spearman 0.503
+epoch  7/10  train MSE 0.00146  eval MAE 0.0598  Spearman 0.511
+epoch  8/10  train MSE 0.00141  eval MAE 0.0557  Spearman 0.509
+epoch  9/10  train MSE 0.00137  eval MAE 0.0588  Spearman 0.509
+epoch 10/10  train MSE 0.00135  eval MAE 0.0592  Spearman 0.505
+eval tiles ['3', '32']: CNN MAE 0.0592 (Spearman 0.505) | confidence baseline MAE 0.0519 (Spearman 0.760) | constant MAE 0.0702

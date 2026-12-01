@@ -1,0 +1,61 @@
+{
+ "tile": "5",
+ "patch_row_col": [
+  2301,
+  0
+ ],
+ "region_r0_r1_c0_c1": [
+  2301,
+  2557,
+  0,
+  244
+ ],
+ "image_patch_shape": [
+  3,
+  256,
+  256
+ ],
+ "probability_shape": [
+  6,
+  256,
+  256
+ ],
+ "cnn_input_shape": [
+  9,
+  256,
+  256
+ ],
+ "predicted_class_share": {
+  "roads": 0.1071929931640625,
+  "buildings": 0.0579376220703125,
+  "low veg.": 0.303466796875,
+  "trees": 0.5056610107421875,
+  "cars": 0.0,
+  "clutter": 0.0257415771484375
+ },
+ "true_class_share_scored_px": {
+  "roads": 0.00928502049618886,
+  "buildings": 0.0,
+  "low veg.": 0.5375598834433597,
+  "trees": 0.4531550960604514,
+  "cars": 0.0,
+  "clutter": 0.0
+ },
+ "confidence_score": 0.1476861387491226,
+ "cnn_score_seed0": 0.1800043284893036,
+ "true_error_rate_patch": 0.2622359778081425,
+ "true_error_rate_region": 0.2700696055684455,
+ "regions_in_tile": 80,
+ "rank_cnn": 1,
+ "rank_confidence": 1,
+ "rank_true_error_rate": 5,
+ "selected_by_cnn": true,
+ "selected_by_confidence": true,
+ "budget": 0.1,
+ "regions_selected_cnn": 8,
+ "region_wrong_px": 15714,
+ "region_scored_px": 58185,
+ "tile_wrong_px": 430687,
+ "tile_coverage_cnn": 0.1577944075395821,
+ "tile_coverage_confidence": 0.38392382402998
+}
