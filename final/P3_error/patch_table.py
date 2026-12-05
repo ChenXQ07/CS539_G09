@@ -1,19 +1,3 @@
-"""P3 - confidence baseline and true error rate of every patch.
-
-    python -m P3_error.patch_table           development tiles (err_train and validation)
-    python -m P3_error.patch_table --test    held-out test tiles (final evaluation)
-
-For each 256x256 patch of the tiles (grid from P1) it writes one row to
-outputs/p3/patches_<model>[_test].csv:
-    n_valid     scored pixels (eroded ground truth, boundaries ignored)
-    n_err       scored pixels where the predicted class is wrong
-    err_rate    n_err / n_valid                  -> training label of the error CNN
-    conf_score  mean of (1 - max class probability) over the scored pixels -> baseline review score
-    conf_all    the same mean over all pixels of the patch (needs no ground-truth mask)
-    region_valid, region_err   the same counts inside the patch's review region (used by P4)
-    tile_valid, tile_err       the same counts in the whole tile (budget and denominator in P4)
-Patches without a scored pixel are skipped.
-"""
 import os
 
 import numpy as np
@@ -44,7 +28,6 @@ def patch_rows(tile, subset):
 
 def main(phase='dev'):
     subsets = C.PHASES[phase]
-    print('P3: computing the true error rate and the confidence score of every {} patch'.format(' and '.join(subsets)))
     os.makedirs(C.P3_DIR, exist_ok=True)
     split = C.load_split()
     rows = [row for subset in subsets for tile in split[subset] for row in patch_rows(tile, subset)]
@@ -52,4 +35,4 @@ def main(phase='dev'):
 
 
 if __name__ == '__main__':
-    main(C.phase_from_cli(__doc__.split('\n')[0]))
+    main(C.phase_from_cli('P3 - confidence baseline and true error rate of every patch.'))
